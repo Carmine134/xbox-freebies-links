@@ -1,7 +1,12 @@
 {
-"count": 13,
+"count": 14,
 "days": 21,
 "items": {
+"9MTG03VPTHS8": {
+"currency": "ISK",
+"free_since": "2026-11-29",
+"title": "Arkheron Friend Pass"
+},
 "9MWF6N6SBWLM": {
 "currency": "ISK",
 "free_since": "2026-11-18",
@@ -69,5 +74,5 @@
 }
 },
 "market": "IS",
-"updated": "2026-11-27T10:15:27"
+"updated": "2026-11-29T09:33:31"
 }

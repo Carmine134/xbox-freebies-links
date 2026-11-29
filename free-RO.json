@@ -1,5 +1,5 @@
 {
-"count": 1377,
+"count": 1378,
 "items": {
 "9MSNJ9K0K211": {
 "currency": "RON",
@@ -95,6 +95,11 @@
 "currency": "RON",
 "free_since": "",
 "title": "Pinball FX - Zen Originals Collection 1 Trial"
+},
+"9MTG03VPTHS8": {
+"currency": "RON",
+"free_since": "2026-11-29",
+"title": "Arkheron Friend Pass"
 },
 "9MTHCR4ML8FF": {
 "currency": "RON",
@@ -6888,5 +6893,5 @@
 }
 },
 "market": "RO",
-"updated": "2026-11-27T10:38:32"
+"updated": "2026-11-29T09:56:34"
 }
