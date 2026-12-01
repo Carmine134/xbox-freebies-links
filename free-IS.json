@@ -1,5 +1,5 @@
 {
-"count": 1422,
+"count": 1420,
 "items": {
 "9MSNJ9K0K211": {
 "currency": "ISK",
@@ -395,11 +395,6 @@
 "currency": "ISK",
 "free_since": "",
 "title": "Human Zoo Tycoon"
-},
-"9MWP2WKBN6FK": {
-"currency": "ISK",
-"free_since": "",
-"title": "Slot Plus"
 },
 "9MWPW1LZPFJR": {
 "currency": "ISK",
@@ -915,11 +910,6 @@
 "currency": "ISK",
 "free_since": "",
 "title": "Block Puzzle Jewels Classic"
-},
-"9N1QZ3MB3CSR": {
-"currency": "ISK",
-"free_since": "",
-"title": "World of Tanks Modern Armor \u2013 Steel Asylum Starter Pack"
 },
 "9N1RGZ81NMVK": {
 "currency": "ISK",
@@ -7113,5 +7103,5 @@
 }
 },
 "market": "IS",
-"updated": "2026-11-29T09:33:31"
+"updated": "2026-12-01T18:20:41"
 }
