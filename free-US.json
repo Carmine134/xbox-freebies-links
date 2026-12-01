@@ -1,5 +1,5 @@
 {
-"count": 2575,
+"count": 2571,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "USD",
@@ -510,11 +510,6 @@
 "currency": "USD",
 "free_since": "",
 "title": "Human Zoo Tycoon"
-},
-"9MWP2WKBN6FK": {
-"currency": "USD",
-"free_since": "",
-"title": "Slot Plus"
 },
 "9MWPW1LZPFJR": {
 "currency": "USD",
@@ -1231,11 +1226,6 @@
 "free_since": "",
 "title": "Block Puzzle Jewels Classic"
 },
-"9N1QZ3MB3CSR": {
-"currency": "USD",
-"free_since": "",
-"title": "World of Tanks Modern Armor \u2013 Steel Asylum Starter Pack"
-},
 "9N1RGZ81NMVK": {
 "currency": "USD",
 "free_since": "",
@@ -1470,11 +1460,6 @@
 "currency": "USD",
 "free_since": "",
 "title": "Bonus Pack: A Gift from Chichae 2"
-},
-"9N3JQ89FZ4NF": {
-"currency": "USD",
-"free_since": "2026-11-02",
-"title": "Delta Force Pack"
 },
 "9N3KJT4MHM4Z": {
 "currency": "USD",
@@ -7100,11 +7085,6 @@
 "currency": "USD",
 "free_since": "",
 "title": "Zaccaria Pinball"
-},
-"9P7M0LQ3JJMP": {
-"currency": "USD",
-"free_since": "2026-11-02",
-"title": "Skull and Bones Legendary Kingpin Boost Pack"
 },
 "9P7MGG8WWNMC": {
 "currency": "USD",
@@ -12878,5 +12858,5 @@
 }
 },
 "market": "US",
-"updated": "2026-11-30T09:48:05"
+"updated": "2026-12-01T17:21:38"
 }
