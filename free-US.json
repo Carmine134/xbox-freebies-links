@@ -1,5 +1,5 @@
 {
-"count": 2571,
+"count": 2577,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "USD",
@@ -510,6 +510,11 @@
 "currency": "USD",
 "free_since": "",
 "title": "Human Zoo Tycoon"
+},
+"9MWPL78C8RZ6": {
+"currency": "USD",
+"free_since": "",
+"title": "Klakier: przygoda Urwiska - Edycja Ostateczna"
 },
 "9MWPW1LZPFJR": {
 "currency": "USD",
@@ -4036,6 +4041,11 @@
 "free_since": "",
 "title": "Bag Fight"
 },
+"9NLVZ0TH5B8M": {
+"currency": "USD",
+"free_since": "",
+"title": "10th Anniversary Memory Pack"
+},
 "9NLW582NTS25": {
 "currency": "USD",
 "free_since": "",
@@ -5366,6 +5376,11 @@
 "free_since": "",
 "title": "Sodaman Demo"
 },
+"9NW1T34WL5LB": {
+"currency": "USD",
+"free_since": "",
+"title": "World of Tanks Modern Armor \u2013 Coldstone Starter Pack"
+},
 "9NW24D328057": {
 "currency": "USD",
 "free_since": "",
@@ -5875,6 +5890,11 @@
 "currency": "USD",
 "free_since": "",
 "title": "Acient sCars"
+},
+"9P0N3QFCF9R5": {
+"currency": "USD",
+"free_since": "",
+"title": "Gift of the Sands Free Pack"
 },
 "9P0N80SXGHND": {
 "currency": "USD",
@@ -7716,6 +7736,11 @@
 "free_since": "",
 "title": "Strings Theory Demo"
 },
+"9PC92HLPZ6BD": {
+"currency": "USD",
+"free_since": "",
+"title": "Attack on Titan 3 DEMO"
+},
 "9PC9DK21LFXJ": {
 "currency": "USD",
 "free_since": "",
@@ -9355,6 +9380,11 @@
 "currency": "USD",
 "free_since": "",
 "title": "Grim Idle (Xbox One)"
+},
+"9PP5KN48HQDQ": {
+"currency": "USD",
+"free_since": "",
+"title": "World of Tanks Modern Armor \u2013 Winter Fest Starter Pack"
 },
 "9PP5L9R9G7N7": {
 "currency": "USD",
@@ -12858,5 +12888,5 @@
 }
 },
 "market": "US",
-"updated": "2026-12-01T17:21:38"
+"updated": "2026-12-02T22:42:04"
 }
