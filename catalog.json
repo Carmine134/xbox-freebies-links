@@ -57098,6 +57098,16 @@
     "title": "Slot Plus",
     "trial": false
    },
+   "9MWPL78C8RZ6": {
+    "achievements": false,
+    "checked": "2026-12-03",
+    "currency": "USD",
+    "free": true,
+    "kind": "Game",
+    "price": 0.0,
+    "title": "Klakier: przygoda Urwiska - Edycja Ostateczna",
+    "trial": false
+   },
    "9MWPW1LZPFJR": {
     "checked": "2026-10-08",
     "currency": "USD",
@@ -65240,6 +65250,16 @@
     "price": 0.0,
     "title": "Bag Fight"
    },
+   "9NLVZ0TH5B8M": {
+    "achievements": false,
+    "checked": "2026-12-03",
+    "currency": "USD",
+    "free": true,
+    "kind": "Durable",
+    "price": 0.0,
+    "title": "10th Anniversary Memory Pack",
+    "trial": false
+   },
    "9NLW582NTS25": {
     "checked": "2026-12-02",
     "currency": "USD",
@@ -68328,6 +68348,16 @@
     "price": null,
     "title": "NODE: The Last Favor of the Antarii (Game Demo)"
    },
+   "9NW1T34WL5LB": {
+    "achievements": false,
+    "checked": "2026-12-03",
+    "currency": "USD",
+    "free": true,
+    "kind": "Durable",
+    "price": 0.0,
+    "title": "World of Tanks Modern Armor \u2013 Coldstone Starter Pack",
+    "trial": false
+   },
    "9NW24D328057": {
     "checked": "2026-10-18",
     "currency": "USD",
@@ -69511,6 +69541,16 @@
     "kind": "Game",
     "price": 0.0,
     "title": "Acient sCars",
+    "trial": false
+   },
+   "9P0N3QFCF9R5": {
+    "achievements": false,
+    "checked": "2026-12-03",
+    "currency": "USD",
+    "free": true,
+    "kind": "Durable",
+    "price": 0.0,
+    "title": "Gift of the Sands Free Pack",
     "trial": false
    },
    "9P0N80SXGHND": {
@@ -73714,6 +73754,16 @@
     "title": "Strings Theory Demo",
     "trial": false
    },
+   "9PC92HLPZ6BD": {
+    "achievements": false,
+    "checked": "2026-12-03",
+    "currency": "USD",
+    "free": true,
+    "kind": "Game",
+    "price": 0.0,
+    "title": "Attack on Titan 3 DEMO",
+    "trial": false
+   },
    "9PCCFS4LJ87L": {
     "checked": "2026-10-23",
     "currency": "USD",
@@ -77365,6 +77415,16 @@
     "kind": "Game",
     "price": 0.0,
     "title": "Grim Idle (Xbox One)"
+   },
+   "9PP5KN48HQDQ": {
+    "achievements": false,
+    "checked": "2026-12-03",
+    "currency": "USD",
+    "free": true,
+    "kind": "Durable",
+    "price": 0.0,
+    "title": "World of Tanks Modern Armor \u2013 Winter Fest Starter Pack",
+    "trial": false
    },
    "9PP5L9R9G7N7": {
     "checked": "2026-10-26",
@@ -86635,5 +86695,5 @@
    }
   }
  },
- "updated": "2026-12-02T23:28:13"
+ "updated": "2026-12-03T12:12:39"
 }
