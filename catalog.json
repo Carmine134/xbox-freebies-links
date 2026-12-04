@@ -63318,6 +63318,16 @@
     "title": "The Thaumaturge: Demo",
     "trial": false
    },
+   "9NFQS8N7W94H": {
+    "achievements": false,
+    "checked": "2026-12-04",
+    "currency": "USD",
+    "free": true,
+    "kind": "Game",
+    "price": 0.0,
+    "title": "Dear Passenger Game",
+    "trial": false
+   },
    "9NFR06DJFQN0": {
     "checked": "2026-10-13",
     "currency": "USD",
@@ -65428,6 +65438,16 @@
     "price": 0.0,
     "title": "PMR: Aussie Rivals Pack"
    },
+   "9NMBXNLT82LK": {
+    "achievements": false,
+    "checked": "2026-12-04",
+    "currency": "USD",
+    "free": true,
+    "kind": "Durable",
+    "price": 0.0,
+    "title": "Pendant: ICHIRAN FELYNE\u30fbBLACK",
+    "trial": false
+   },
    "9NMCHR0K62RB": {
     "checked": "2026-12-04",
     "currency": "USD",
@@ -67238,6 +67258,16 @@
     "kind": "Durable",
     "price": null,
     "title": "Palico Edit Voucher: Single Voucher (Free Trial Version)"
+   },
+   "9NS5WBWJ0GJJ": {
+    "achievements": false,
+    "checked": "2026-12-04",
+    "currency": "USD",
+    "free": true,
+    "kind": "Game",
+    "price": 0.0,
+    "title": "Aeterna Lucis Demo",
+    "trial": false
    },
    "9NS89M89PPNL": {
     "checked": "2026-12-04",
@@ -73275,6 +73305,16 @@
     "kind": "Game",
     "price": 0.0,
     "title": "NEIGHBORS: Suburban Warfare"
+   },
+   "9PB27N1LQ43G": {
+    "achievements": false,
+    "checked": "2026-12-04",
+    "currency": "USD",
+    "free": true,
+    "kind": "Durable",
+    "price": 0.0,
+    "title": "Pendant: ICHIRAN FELYNE\u30fbRED",
+    "trial": false
    },
    "9PB2TNR9CR2D": {
     "checked": "2026-12-04",
@@ -86695,5 +86735,5 @@
    }
   }
  },
- "updated": "2026-12-04T02:38:33"
+ "updated": "2026-12-04T12:10:45"
 }
