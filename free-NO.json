@@ -1,5 +1,5 @@
 {
-"count": 2469,
+"count": 2471,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "NOK",
@@ -3071,6 +3071,11 @@
 "free_since": "",
 "title": "The Thaumaturge: Demo"
 },
+"9NFQS8N7W94H": {
+"currency": "NOK",
+"free_since": "",
+"title": "Dear Passenger Game"
+},
 "9NFR06DJFQN0": {
 "currency": "NOK",
 "free_since": "",
@@ -3911,6 +3916,11 @@
 "free_since": "",
 "title": "PMR: Aussie Rivals Pack"
 },
+"9NMBXNLT82LK": {
+"currency": "NOK",
+"free_since": "2026-12-04",
+"title": "Pendant: ICHIRAN FELYNE\u30fbBLACK"
+},
 "9NMCMQSCHX4Z": {
 "currency": "NOK",
 "free_since": "",
@@ -4650,6 +4660,11 @@
 "currency": "NOK",
 "free_since": "",
 "title": "Palico Edit Voucher: Single Voucher (Free Trial Version)"
+},
+"9NS5WBWJ0GJJ": {
+"currency": "NOK",
+"free_since": "",
+"title": "Aeterna Lucis Demo"
 },
 "9NS5X0XJ4DF8": {
 "currency": "NOK",
@@ -6856,11 +6871,6 @@
 "free_since": "",
 "title": "Contraband Police Demo"
 },
-"9P7WMQGS5TQM": {
-"currency": "NOK",
-"free_since": "",
-"title": "Ball Race 5: Volleyball DEMO"
-},
 "9P7XZNBF2BT3": {
 "currency": "NOK",
 "free_since": "",
@@ -7025,11 +7035,6 @@
 "currency": "NOK",
 "free_since": "",
 "title": "Trench Digger"
-},
-"9P8NX462BXD2": {
-"currency": "NOK",
-"free_since": "",
-"title": "Ball Race 4: Goal! DEMO"
 },
 "9P8Q0QTG042T": {
 "currency": "NOK",
@@ -7210,6 +7215,11 @@
 "currency": "NOK",
 "free_since": "2026-10-01",
 "title": "NEIGHBORS: Suburban Warfare"
+},
+"9PB27N1LQ43G": {
+"currency": "NOK",
+"free_since": "2026-12-04",
+"title": "Pendant: ICHIRAN FELYNE\u30fbRED"
 },
 "9PB2TNR9CR2D": {
 "currency": "NOK",
@@ -7865,11 +7875,6 @@
 "currency": "NOK",
 "free_since": "",
 "title": "Georifters Demo"
-},
-"9PG0CK68S5LP": {
-"currency": "NOK",
-"free_since": "",
-"title": "Helicopter Money DEMO"
 },
 "9PG0M1KXLXX1": {
 "currency": "NOK",
@@ -8675,6 +8680,11 @@
 "currency": "NOK",
 "free_since": "",
 "title": "Starliner Evolved"
+},
+"9PMH53T71WBB": {
+"currency": "NOK",
+"free_since": "2026-12-04",
+"title": "Dead City: Red Protocol"
 },
 "9PMJH5302J16": {
 "currency": "NOK",
@@ -12348,5 +12358,5 @@
 }
 },
 "market": "NO",
-"updated": "2026-12-02T22:48:40"
+"updated": "2026-12-04T02:13:22"
 }

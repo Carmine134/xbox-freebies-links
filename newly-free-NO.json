@@ -1,5 +1,5 @@
 {
-"count": 6,
+"count": 9,
 "days": 21,
 "items": {
 "9MTG03VPTHS8": {
@@ -12,6 +12,11 @@
 "free_since": "2026-11-15",
 "title": "SuperMarket Manager Simulator"
 },
+"9NMBXNLT82LK": {
+"currency": "NOK",
+"free_since": "2026-12-04",
+"title": "Pendant: ICHIRAN FELYNE\u30fbBLACK"
+},
 "9NT5Z9B7TQG9": {
 "currency": "NOK",
 "free_since": "2026-11-13",
@@ -22,6 +27,11 @@
 "free_since": "2026-11-19",
 "title": "You're Nuts! Friend's Pass"
 },
+"9PB27N1LQ43G": {
+"currency": "NOK",
+"free_since": "2026-12-04",
+"title": "Pendant: ICHIRAN FELYNE\u30fbRED"
+},
 "9PBCSPVH57N2": {
 "currency": "NOK",
 "free_since": "2026-11-20",
@@ -31,8 +41,13 @@
 "currency": "NOK",
 "free_since": "2026-11-27",
 "title": "Idle Breaker"
+},
+"9PMH53T71WBB": {
+"currency": "NOK",
+"free_since": "2026-12-04",
+"title": "Dead City: Red Protocol"
 }
 },
 "market": "NO",
-"updated": "2026-12-02T22:48:40"
+"updated": "2026-12-04T02:13:22"
 }

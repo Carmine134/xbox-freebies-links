@@ -1,5 +1,5 @@
 {
-"count": 2577,
+"count": 2579,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "USD",
@@ -3206,6 +3206,11 @@
 "free_since": "",
 "title": "The Thaumaturge: Demo"
 },
+"9NFQS8N7W94H": {
+"currency": "USD",
+"free_since": "",
+"title": "Dear Passenger Game"
+},
 "9NFR06DJFQN0": {
 "currency": "USD",
 "free_since": "",
@@ -4116,6 +4121,11 @@
 "free_since": "",
 "title": "PMR: Aussie Rivals Pack"
 },
+"9NMBXNLT82LK": {
+"currency": "USD",
+"free_since": "2026-12-04",
+"title": "Pendant: ICHIRAN FELYNE\u30fbBLACK"
+},
 "9NMCMQSCHX4Z": {
 "currency": "USD",
 "free_since": "",
@@ -4905,6 +4915,11 @@
 "currency": "USD",
 "free_since": "",
 "title": "Palico Edit Voucher: Single Voucher (Free Trial Version)"
+},
+"9NS5WBWJ0GJJ": {
+"currency": "USD",
+"free_since": "",
+"title": "Aeterna Lucis Demo"
 },
 "9NS5X0XJ4DF8": {
 "currency": "USD",
@@ -7156,11 +7171,6 @@
 "free_since": "",
 "title": "Contraband Police Demo"
 },
-"9P7WMQGS5TQM": {
-"currency": "USD",
-"free_since": "",
-"title": "Ball Race 5: Volleyball DEMO"
-},
 "9P7XZNBF2BT3": {
 "currency": "USD",
 "free_since": "",
@@ -7330,11 +7340,6 @@
 "currency": "USD",
 "free_since": "",
 "title": "Trench Digger"
-},
-"9P8NX462BXD2": {
-"currency": "USD",
-"free_since": "",
-"title": "Ball Race 4: Goal! DEMO"
 },
 "9P8Q0QTG042T": {
 "currency": "USD",
@@ -7515,6 +7520,11 @@
 "currency": "USD",
 "free_since": "2026-10-01",
 "title": "NEIGHBORS: Suburban Warfare"
+},
+"9PB27N1LQ43G": {
+"currency": "USD",
+"free_since": "2026-12-04",
+"title": "Pendant: ICHIRAN FELYNE\u30fbRED"
 },
 "9PB2TNR9CR2D": {
 "currency": "USD",
@@ -8210,11 +8220,6 @@
 "currency": "USD",
 "free_since": "",
 "title": "Georifters Demo"
-},
-"9PG0CK68S5LP": {
-"currency": "USD",
-"free_since": "",
-"title": "Helicopter Money DEMO"
 },
 "9PG0M1KXLXX1": {
 "currency": "USD",
@@ -9075,6 +9080,11 @@
 "currency": "USD",
 "free_since": "",
 "title": "Starliner Evolved"
+},
+"9PMH53T71WBB": {
+"currency": "USD",
+"free_since": "2026-12-04",
+"title": "Dead City: Red Protocol"
 },
 "9PMJH5302J16": {
 "currency": "USD",
@@ -12888,5 +12898,5 @@
 }
 },
 "market": "US",
-"updated": "2026-12-02T22:42:04"
+"updated": "2026-12-04T02:03:56"
 }
