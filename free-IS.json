@@ -1,5 +1,5 @@
 {
-"count": 1420,
+"count": 1424,
 "items": {
 "9MSNJ9K0K211": {
 "currency": "ISK",
@@ -395,6 +395,11 @@
 "currency": "ISK",
 "free_since": "",
 "title": "Human Zoo Tycoon"
+},
+"9MWPL78C8RZ6": {
+"currency": "ISK",
+"free_since": "",
+"title": "Klakier: przygoda Urwiska - Edycja Ostateczna"
 },
 "9MWPW1LZPFJR": {
 "currency": "ISK",
@@ -2376,6 +2381,11 @@
 "free_since": "",
 "title": "The Thaumaturge: Demo"
 },
+"9NFQS8N7W94H": {
+"currency": "ISK",
+"free_since": "",
+"title": "Dear Passenger Game"
+},
 "9NFR06DJFQN0": {
 "currency": "ISK",
 "free_since": "",
@@ -3541,6 +3551,11 @@
 "free_since": "",
 "title": "HextrisX"
 },
+"9NS5WBWJ0GJJ": {
+"currency": "ISK",
+"free_since": "",
+"title": "Aeterna Lucis Demo"
+},
 "9NS5X0XJ4DF8": {
 "currency": "ISK",
 "free_since": "",
@@ -3875,6 +3890,11 @@
 "currency": "ISK",
 "free_since": "",
 "title": "Sodaman Demo"
+},
+"9NW1T34WL5LB": {
+"currency": "ISK",
+"free_since": "",
+"title": "World of Tanks Modern Armor \u2013 Coldstone Starter Pack"
 },
 "9NW24D328057": {
 "currency": "ISK",
@@ -4260,6 +4280,11 @@
 "currency": "ISK",
 "free_since": "",
 "title": "Acient sCars"
+},
+"9P0N3QFCF9R5": {
+"currency": "ISK",
+"free_since": "",
+"title": "Gift of the Sands Free Pack"
 },
 "9P0N80SXGHND": {
 "currency": "ISK",
@@ -5181,11 +5206,6 @@
 "free_since": "",
 "title": "Contraband Police Demo"
 },
-"9P7WMQGS5TQM": {
-"currency": "ISK",
-"free_since": "",
-"title": "Ball Race 5: Volleyball DEMO"
-},
 "9P7XZNBF2BT3": {
 "currency": "ISK",
 "free_since": "",
@@ -5330,11 +5350,6 @@
 "currency": "ISK",
 "free_since": "",
 "title": "Trench Digger"
-},
-"9P8NX462BXD2": {
-"currency": "ISK",
-"free_since": "",
-"title": "Ball Race 4: Goal! DEMO"
 },
 "9P8SQQJ5T94B": {
 "currency": "ISK",
@@ -5981,11 +5996,6 @@
 "free_since": "",
 "title": "Georifters Demo"
 },
-"9PG0CK68S5LP": {
-"currency": "ISK",
-"free_since": "",
-"title": "Helicopter Money DEMO"
-},
 "9PG3XKDFHRVW": {
 "currency": "ISK",
 "free_since": "",
@@ -6606,6 +6616,11 @@
 "free_since": "",
 "title": "Starliner Evolved"
 },
+"9PMH53T71WBB": {
+"currency": "ISK",
+"free_since": "2026-12-04",
+"title": "Dead City: Red Protocol"
+},
 "9PMJH5302J16": {
 "currency": "ISK",
 "free_since": "",
@@ -6805,6 +6820,11 @@
 "currency": "ISK",
 "free_since": "",
 "title": "Halo Infinite"
+},
+"9PP5KN48HQDQ": {
+"currency": "ISK",
+"free_since": "",
+"title": "World of Tanks Modern Armor \u2013 Winter Fest Starter Pack"
 },
 "9PP5L9R9G7N7": {
 "currency": "ISK",
@@ -7103,5 +7123,5 @@
 }
 },
 "market": "IS",
-"updated": "2026-12-01T18:20:41"
+"updated": "2026-12-04T02:44:47"
 }

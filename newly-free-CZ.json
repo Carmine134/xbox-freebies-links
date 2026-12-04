@@ -1,5 +1,5 @@
 {
-"count": 7,
+"count": 8,
 "days": 21,
 "items": {
 "9MTG03VPTHS8": {
@@ -36,8 +36,13 @@
 "currency": "CZK",
 "free_since": "2026-11-27",
 "title": "Idle Breaker"
+},
+"9PMH53T71WBB": {
+"currency": "CZK",
+"free_since": "2026-12-04",
+"title": "Dead City: Red Protocol"
 }
 },
 "market": "CZ",
-"updated": "2026-12-01T18:43:45"
+"updated": "2026-12-04T03:03:29"
 }
