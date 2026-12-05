@@ -1,5 +1,5 @@
 {
-"count": 2418,
+"count": 2423,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "DKK",
@@ -600,6 +600,11 @@
 "currency": "DKK",
 "free_since": "",
 "title": "60 Seconds! Reatomized Demo"
+},
+"9MXF8G7MK3Z6": {
+"currency": "DKK",
+"free_since": "",
+"title": "Underworld Idle"
 },
 "9MXGG3LT5LT8": {
 "currency": "DKK",
@@ -2986,6 +2991,11 @@
 "free_since": "",
 "title": "beatranju"
 },
+"9NFB0KTTJ3VR": {
+"currency": "DKK",
+"free_since": "",
+"title": "Neon Abyss 2 - Sakura Discipline"
+},
 "9NFCK5WRZH4W": {
 "currency": "DKK",
 "free_since": "",
@@ -3110,6 +3120,11 @@
 "currency": "DKK",
 "free_since": "",
 "title": "TEKKEN 8 - DEMO"
+},
+"9NG294FH3GDQ": {
+"currency": "DKK",
+"free_since": "",
+"title": "Underworld Idle (Xbox One)"
 },
 "9NG3VN0MB1GD": {
 "currency": "DKK",
@@ -4366,6 +4381,11 @@
 "free_since": "",
 "title": "Pinball FX - Williams Pinball Collection 2 Trial"
 },
+"9NQZFJH9LB8X": {
+"currency": "DKK",
+"free_since": "",
+"title": "Block Jam"
+},
 "9NR0WKTN606Z": {
 "currency": "DKK",
 "free_since": "",
@@ -4434,7 +4454,7 @@
 "9NRJSW9ZPCTR": {
 "currency": "DKK",
 "free_since": "",
-"title": "FS22 - AGI Pack"
+"title": "FS22: AGI Pack"
 },
 "9NRKB32PB1Z4": {
 "currency": "DKK",
@@ -7670,6 +7690,11 @@
 "currency": "DKK",
 "free_since": "",
 "title": "Slitterhead Demo"
+},
+"9PG2L3S83GF3": {
+"currency": "DKK",
+"free_since": "",
+"title": "Bloom Cardix Transformation Skin"
 },
 "9PG3XKDFHRVW": {
 "currency": "DKK",
@@ -12093,5 +12118,5 @@
 }
 },
 "market": "DK",
-"updated": "2026-12-04T03:15:49"
+"updated": "2026-12-05T10:11:21"
 }

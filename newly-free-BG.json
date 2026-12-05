@@ -1,5 +1,5 @@
 {
-"count": 15,
+"count": 14,
 "days": 21,
 "items": {
 "9MTG03VPTHS8": {
@@ -42,11 +42,6 @@
 "free_since": "2026-11-18",
 "title": "Accessory: Fang Talisman"
 },
-"9NT5Z9B7TQG9": {
-"currency": "EUR",
-"free_since": "2026-11-13",
-"title": "QUTAS67 - Qubic Ultimate Tap Adventure Simulator 2067"
-},
 "9P1Q7540BNKT": {
 "currency": "EUR",
 "free_since": "2026-11-19",
@@ -79,5 +74,5 @@
 }
 },
 "market": "BG",
-"updated": "2026-12-04T03:27:28"
+"updated": "2026-12-05T10:19:03"
 }

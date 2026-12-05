@@ -1,5 +1,5 @@
 {
-"count": 1380,
+"count": 1385,
 "items": {
 "9MSNJ9K0K211": {
 "currency": "RON",
@@ -475,6 +475,11 @@
 "currency": "RON",
 "free_since": "",
 "title": "Neverwinter - Bead-Adorned Fur Pack"
+},
+"9MXF8G7MK3Z6": {
+"currency": "RON",
+"free_since": "",
+"title": "Underworld Idle"
 },
 "9MXGG3LT5LT8": {
 "currency": "RON",
@@ -2311,6 +2316,11 @@
 "free_since": "",
 "title": "beatranju"
 },
+"9NFB0KTTJ3VR": {
+"currency": "RON",
+"free_since": "",
+"title": "Neon Abyss 2 - Sakura Discipline"
+},
 "9NFDN83XJZ6J": {
 "currency": "RON",
 "free_since": "",
@@ -2410,6 +2420,11 @@
 "currency": "RON",
 "free_since": "2026-11-18",
 "title": "Accessory: Royal Monocle"
+},
+"9NG294FH3GDQ": {
+"currency": "RON",
+"free_since": "",
+"title": "Underworld Idle (Xbox One)"
 },
 "9NG3VN0MB1GD": {
 "currency": "RON",
@@ -3330,6 +3345,11 @@
 "currency": "RON",
 "free_since": "",
 "title": "Pinball FX - Williams Pinball Collection 2 Trial"
+},
+"9NQZFJH9LB8X": {
+"currency": "RON",
+"free_since": "",
+"title": "Block Jam"
 },
 "9NR0WKTN606Z": {
 "currency": "RON",
@@ -5806,6 +5826,11 @@
 "free_since": "",
 "title": "Slitterhead Demo"
 },
+"9PG2L3S83GF3": {
+"currency": "RON",
+"free_since": "",
+"title": "Bloom Cardix Transformation Skin"
+},
 "9PG3XKDFHRVW": {
 "currency": "RON",
 "free_since": "",
@@ -6903,5 +6928,5 @@
 }
 },
 "market": "RO",
-"updated": "2026-12-04T03:21:36"
+"updated": "2026-12-05T10:15:23"
 }
