@@ -1,5 +1,5 @@
 {
-"count": 9,
+"count": 8,
 "days": 21,
 "items": {
 "9MTG03VPTHS8": {
@@ -16,11 +16,6 @@
 "currency": "TRY",
 "free_since": "2026-12-04",
 "title": "Pendant: ICHIRAN FELYNE\u30fbBLACK"
-},
-"9NT5Z9B7TQG9": {
-"currency": "TRY",
-"free_since": "2026-11-13",
-"title": "QUTAS67 - Qubic Ultimate Tap Adventure Simulator 2067"
 },
 "9P1Q7540BNKT": {
 "currency": "TRY",
@@ -49,5 +44,5 @@
 }
 },
 "market": "TR",
-"updated": "2026-12-04T02:08:39"
+"updated": "2026-12-05T09:03:28"
 }
