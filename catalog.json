@@ -69682,6 +69682,16 @@
     "price": 0.0,
     "title": "Century: Age of Ashes - Elite Sentry Edition"
    },
+   "9P0X6MBX3BJ2": {
+    "achievements": false,
+    "checked": "2026-12-06",
+    "currency": "USD",
+    "free": true,
+    "kind": "Game",
+    "price": 0.0,
+    "title": "DeathGearX",
+    "trial": false
+   },
    "9P0XGNMQSL4X": {
     "checked": "2026-10-19",
     "currency": "USD",
@@ -86785,5 +86795,5 @@
    }
   }
  },
- "updated": "2026-12-06T09:36:09"
+ "updated": "2026-12-06T12:10:03"
 }
