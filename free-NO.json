@@ -1,5 +1,5 @@
 {
-"count": 2476,
+"count": 2477,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "NOK",
@@ -5690,6 +5690,11 @@
 "currency": "NOK",
 "free_since": "",
 "title": "Century: Age of Ashes - Elite Sentry Edition"
+},
+"9P0X6MBX3BJ2": {
+"currency": "NOK",
+"free_since": "",
+"title": "DeathGearX"
 },
 "9P0XGNMQSL4X": {
 "currency": "NOK",
@@ -12383,5 +12388,5 @@
 }
 },
 "market": "NO",
-"updated": "2026-12-05T09:08:18"
+"updated": "2026-12-06T08:55:47"
 }
