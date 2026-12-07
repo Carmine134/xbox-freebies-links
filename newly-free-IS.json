@@ -1,5 +1,5 @@
 {
-"count": 14,
+"count": 13,
 "days": 21,
 "items": {
 "9MTG03VPTHS8": {
@@ -16,11 +16,6 @@
 "currency": "ISK",
 "free_since": "2026-11-18",
 "title": "Accessory: Ornament of Bonds"
-},
-"9MZZMK67WPFZ": {
-"currency": "ISK",
-"free_since": "2026-11-15",
-"title": "SuperMarket Manager Simulator"
 },
 "9N1WTD52MLBW": {
 "currency": "ISK",
@@ -74,5 +69,5 @@
 }
 },
 "market": "IS",
-"updated": "2026-12-05T09:54:03"
+"updated": "2026-12-07T10:46:59"
 }

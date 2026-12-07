@@ -1,5 +1,5 @@
 {
-"count": 1382,
+"count": 1386,
 "items": {
 "9MSNJ9K0K211": {
 "currency": "EUR",
@@ -316,6 +316,11 @@
 "free_since": "",
 "title": "FragPunk"
 },
+"9MW7B33R314Q": {
+"currency": "EUR",
+"free_since": "",
+"title": "Riskatta"
+},
 "9MW7D2WHRSBG": {
 "currency": "EUR",
 "free_since": "",
@@ -550,6 +555,11 @@
 "currency": "EUR",
 "free_since": "",
 "title": "Deadzone Rogue 2 Demo"
+},
+"9MZ5BKJ0SVD3": {
+"currency": "EUR",
+"free_since": "",
+"title": "Maghi Furiosi kore"
 },
 "9MZ7G5CM4R5D": {
 "currency": "EUR",
@@ -4216,6 +4226,11 @@
 "free_since": "",
 "title": "Century: Age of Ashes - Elite Sentry Edition"
 },
+"9P0X6MBX3BJ2": {
+"currency": "EUR",
+"free_since": "",
+"title": "DeathGearX"
+},
 "9P0XGNMQSL4X": {
 "currency": "EUR",
 "free_since": "",
@@ -5265,6 +5280,11 @@
 "currency": "EUR",
 "free_since": "",
 "title": "Onimusha: WotS - Materials Pack: Red Souls I"
+},
+"9P97P4632DV3": {
+"currency": "EUR",
+"free_since": "",
+"title": "Milo City"
 },
 "9P9BB5SKDBMZ": {
 "currency": "EUR",
@@ -6913,5 +6933,5 @@
 }
 },
 "market": "BG",
-"updated": "2026-12-05T10:19:03"
+"updated": "2026-12-07T11:41:03"
 }

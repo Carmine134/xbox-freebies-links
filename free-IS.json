@@ -1,5 +1,5 @@
 {
-"count": 1429,
+"count": 1431,
 "items": {
 "9MSNJ9K0K211": {
 "currency": "ISK",
@@ -321,6 +321,11 @@
 "free_since": "",
 "title": "FragPunk"
 },
+"9MW7B33R314Q": {
+"currency": "ISK",
+"free_since": "",
+"title": "Riskatta"
+},
 "9MW7D2WHRSBG": {
 "currency": "ISK",
 "free_since": "",
@@ -555,6 +560,11 @@
 "currency": "ISK",
 "free_since": "",
 "title": "Deadzone Rogue 2 Demo"
+},
+"9MZ5BKJ0SVD3": {
+"currency": "ISK",
+"free_since": "",
+"title": "Maghi Furiosi kore"
 },
 "9MZ7G5CM4R5D": {
 "currency": "ISK",
@@ -3796,11 +3806,6 @@
 "free_since": "",
 "title": "Zombie Army 4: Repeater Rifle Bundle"
 },
-"9NTXRMMXVGWT": {
-"currency": "ISK",
-"free_since": "",
-"title": "Kattastick"
-},
 "9NV1F6BQVCX1": {
 "currency": "ISK",
 "free_since": "",
@@ -4325,6 +4330,11 @@
 "currency": "ISK",
 "free_since": "",
 "title": "Century: Age of Ashes - Elite Sentry Edition"
+},
+"9P0X6MBX3BJ2": {
+"currency": "ISK",
+"free_since": "",
+"title": "DeathGearX"
 },
 "9P0XGNMQSL4X": {
 "currency": "ISK",
@@ -7148,5 +7158,5 @@
 }
 },
 "market": "IS",
-"updated": "2026-12-05T09:54:03"
+"updated": "2026-12-07T10:46:59"
 }

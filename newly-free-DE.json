@@ -1,16 +1,11 @@
 {
-"count": 7,
+"count": 6,
 "days": 21,
 "items": {
 "9MTG03VPTHS8": {
 "currency": "EUR",
 "free_since": "2026-11-29",
 "title": "Arkheron Friend Pass"
-},
-"9MZZMK67WPFZ": {
-"currency": "EUR",
-"free_since": "2026-11-15",
-"title": "SuperMarket Manager Simulator"
 },
 "9N8Q2DKWVLNX": {
 "currency": "EUR",
@@ -39,5 +34,5 @@
 }
 },
 "market": "DE",
-"updated": "2026-12-05T09:50:18"
+"updated": "2026-12-07T10:39:05"
 }
