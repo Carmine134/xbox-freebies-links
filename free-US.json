@@ -1,5 +1,5 @@
 {
-"count": 2585,
+"count": 2586,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "USD",
@@ -421,6 +421,11 @@
 "free_since": "",
 "title": "FragPunk"
 },
+"9MW7B33R314Q": {
+"currency": "USD",
+"free_since": "",
+"title": "Riskatta"
+},
 "9MW7D2WHRSBG": {
 "currency": "USD",
 "free_since": "",
@@ -740,6 +745,11 @@
 "currency": "USD",
 "free_since": "",
 "title": "Mr. DRILLER DrillLand Demo"
+},
+"9MZ5BKJ0SVD3": {
+"currency": "USD",
+"free_since": "",
+"title": "Maghi Furiosi kore"
 },
 "9MZ607S3NJRB": {
 "currency": "USD",
@@ -5235,11 +5245,6 @@
 "currency": "USD",
 "free_since": "",
 "title": "The Surge 2 - JCPD Gear Pack"
-},
-"9NTXRMMXVGWT": {
-"currency": "USD",
-"free_since": "",
-"title": "Kattastick"
 },
 "9NV1F6BQVCX1": {
 "currency": "USD",
@@ -12928,5 +12933,5 @@
 }
 },
 "market": "US",
-"updated": "2026-12-06T08:48:19"
+"updated": "2026-12-07T09:47:55"
 }
