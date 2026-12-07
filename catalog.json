@@ -56837,6 +56837,16 @@
     "title": "Mad Ball Racer",
     "trial": false
    },
+   "9MW7B33R314Q": {
+    "achievements": false,
+    "checked": "2026-12-07",
+    "currency": "USD",
+    "free": true,
+    "kind": "Game",
+    "price": 0.0,
+    "title": "Riskatta",
+    "trial": false
+   },
    "9MW7D2WHRSBG": {
     "checked": "2026-10-07",
     "currency": "USD",
@@ -57698,6 +57708,16 @@
     "kind": "Game",
     "price": 0.0,
     "title": "Mr. DRILLER DrillLand Demo",
+    "trial": false
+   },
+   "9MZ5BKJ0SVD3": {
+    "achievements": false,
+    "checked": "2026-12-07",
+    "currency": "USD",
+    "free": true,
+    "kind": "Game",
+    "price": 0.0,
+    "title": "Maghi Furiosi kore",
     "trial": false
    },
    "9MZ607S3NJRB": {
@@ -86795,5 +86815,5 @@
    }
   }
  },
- "updated": "2026-12-07T10:37:56"
+ "updated": "2026-12-07T18:47:35"
 }
