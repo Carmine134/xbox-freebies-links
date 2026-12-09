@@ -1,5 +1,5 @@
 {
-"count": 2327,
+"count": 2326,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "TRY",
@@ -9131,11 +9131,6 @@
 "free_since": "",
 "title": "Grumio's Forgotten Trick Bag"
 },
-"BP021F0PG0D4": {
-"currency": "TRY",
-"free_since": "",
-"title": "The Four Kings Casino and Slots"
-},
 "BP04T6NHF4SL": {
 "currency": "TRY",
 "free_since": "",
@@ -11638,5 +11633,5 @@
 }
 },
 "market": "TR",
-"updated": "2026-12-08T11:56:18"
+"updated": "2026-12-09T12:47:27"
 }
