@@ -1,11 +1,16 @@
 {
-"count": 7,
+"count": 8,
 "days": 21,
 "items": {
 "9MTG03VPTHS8": {
 "currency": "TRY",
 "free_since": "2026-11-28",
 "title": "Arkheron Friend Pass"
+},
+"9NG0B3DF6W26": {
+"currency": "TRY",
+"free_since": "2026-12-10",
+"title": "Character Customization Item: Wings of Freedom Hoodie"
 },
 "9NMBXNLT82LK": {
 "currency": "TRY",
@@ -39,5 +44,5 @@
 }
 },
 "market": "TR",
-"updated": "2026-12-09T12:47:27"
+"updated": "2026-12-10T15:33:22"
 }

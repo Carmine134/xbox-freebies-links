@@ -1,5 +1,5 @@
 {
-"count": 2500,
+"count": 2502,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "GBP",
@@ -3195,6 +3195,11 @@
 "currency": "GBP",
 "free_since": "",
 "title": "Accessory: Royal Monocle"
+},
+"9NG0B3DF6W26": {
+"currency": "GBP",
+"free_since": "2026-12-10",
+"title": "Character Customization Item: Wings of Freedom Hoodie"
 },
 "9NG1JPX403JM": {
 "currency": "GBP",
@@ -7165,6 +7170,11 @@
 "currency": "GBP",
 "free_since": "",
 "title": "The Texas Chain Saw Massacre - Chainsaw Skin Variants"
+},
+"9P9D4P7KJW13": {
+"currency": "GBP",
+"free_since": "",
+"title": "Pinball FX - Williams\u2122 Pinball Volume 11 Trial"
 },
 "9P9DH2VDXDSR": {
 "currency": "GBP",
@@ -12503,5 +12513,5 @@
 }
 },
 "market": "GB",
-"updated": "2026-12-09T12:58:09"
+"updated": "2026-12-10T15:49:50"
 }

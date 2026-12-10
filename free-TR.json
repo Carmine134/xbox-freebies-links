@@ -1,5 +1,5 @@
 {
-"count": 2326,
+"count": 2328,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "TRY",
@@ -3125,6 +3125,11 @@
 "currency": "TRY",
 "free_since": "",
 "title": "Accessory: Royal Monocle"
+},
+"9NG0B3DF6W26": {
+"currency": "TRY",
+"free_since": "2026-12-10",
+"title": "Character Customization Item: Wings of Freedom Hoodie"
 },
 "9NG1JPX403JM": {
 "currency": "TRY",
@@ -7025,6 +7030,11 @@
 "currency": "TRY",
 "free_since": "",
 "title": "The Texas Chain Saw Massacre - Chainsaw Skin Variants"
+},
+"9P9D4P7KJW13": {
+"currency": "TRY",
+"free_since": "",
+"title": "Pinball FX - Williams\u2122 Pinball Volume 11 Trial"
 },
 "9P9DH2VDXDSR": {
 "currency": "TRY",
@@ -11633,5 +11643,5 @@
 }
 },
 "market": "TR",
-"updated": "2026-12-09T12:47:27"
+"updated": "2026-12-10T15:33:22"
 }
