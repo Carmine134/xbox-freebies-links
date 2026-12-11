@@ -63525,6 +63525,16 @@
     "price": 0.0,
     "title": "Accessory: Royal Monocle"
    },
+   "9NG0B3DF6W26": {
+    "achievements": false,
+    "checked": "2026-12-11",
+    "currency": "USD",
+    "free": true,
+    "kind": "Durable",
+    "price": 0.0,
+    "title": "Character Customization Item: Wings of Freedom Hoodie",
+    "trial": false
+   },
    "9NG1JPX403JM": {
     "checked": "2026-10-14",
     "currency": "USD",
@@ -73124,6 +73134,16 @@
     "kind": "Durable",
     "price": 0.0,
     "title": "The Texas Chain Saw Massacre - Chainsaw Skin Variants"
+   },
+   "9P9D4P7KJW13": {
+    "achievements": false,
+    "checked": "2026-12-11",
+    "currency": "USD",
+    "free": true,
+    "kind": "Durable",
+    "price": 0.0,
+    "title": "Pinball FX - Williams\u2122 Pinball Volume 11 Trial",
+    "trial": false
    },
    "9P9DH2VDXDSR": {
     "checked": "2026-10-22",
@@ -86825,5 +86845,5 @@
    }
   }
  },
- "updated": "2026-12-10T16:04:15"
+ "updated": "2026-12-11T12:05:42"
 }
