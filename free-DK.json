@@ -1,5 +1,5 @@
 {
-"count": 2426,
+"count": 2432,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "DKK",
@@ -780,6 +780,11 @@
 "currency": "DKK",
 "free_since": "",
 "title": "Captain Cat Demo"
+},
+"9MZKNK48W582": {
+"currency": "DKK",
+"free_since": "",
+"title": "EXODUS Demo"
 },
 "9MZKQP6VJ6BC": {
 "currency": "DKK",
@@ -2286,6 +2291,11 @@
 "free_since": "",
 "title": "New York Mysteries 5: Power of Art"
 },
+"9N9Q8VFJL1NF": {
+"currency": "DKK",
+"free_since": "2026-12-11",
+"title": "Golf Orbit: Perfect Swing"
+},
 "9N9R3C5MLN96": {
 "currency": "DKK",
 "free_since": "",
@@ -3125,6 +3135,11 @@
 "currency": "DKK",
 "free_since": "",
 "title": "Accessory: Royal Monocle"
+},
+"9NG0B3DF6W26": {
+"currency": "DKK",
+"free_since": "2026-12-11",
+"title": "Character Customization Item: Wings of Freedom Hoodie"
 },
 "9NG1JPX403JM": {
 "currency": "DKK",
@@ -5506,6 +5521,11 @@
 "free_since": "",
 "title": "HOT WHEELS UNLEASHED\u2122 2 - AcceleRacers Free Pack 2"
 },
+"9P0KHDZSGQH8": {
+"currency": "DKK",
+"free_since": "",
+"title": "Monster Hunter Wilds: Ascendance Beta test"
+},
 "9P0KHZK4585D": {
 "currency": "DKK",
 "free_since": "",
@@ -6726,6 +6746,11 @@
 "free_since": "",
 "title": "Differences online: Find Object Game"
 },
+"9P7QN9KXLHCW": {
+"currency": "DKK",
+"free_since": "2026-12-11",
+"title": "Dying Light: The Beast - Action Hero Essentials"
+},
 "9P7TSFN5ZP47": {
 "currency": "DKK",
 "free_since": "",
@@ -6975,6 +7000,11 @@
 "currency": "DKK",
 "free_since": "",
 "title": "The Texas Chain Saw Massacre - Chainsaw Skin Variants"
+},
+"9P9D4P7KJW13": {
+"currency": "DKK",
+"free_since": "",
+"title": "Pinball FX - Williams\u2122 Pinball Volume 11 Trial"
 },
 "9P9DH2VDXDSR": {
 "currency": "DKK",
@@ -7719,7 +7749,7 @@
 "9PG4MHK4JMSB": {
 "currency": "DKK",
 "free_since": "",
-"title": "EA SPORTS FC\u2122 27 Lite"
+"title": "EA SPORTS FC\u2122 27 - Free Trial"
 },
 "9PG4N5WH84M7": {
 "currency": "DKK",
@@ -12133,5 +12163,5 @@
 }
 },
 "market": "DK",
-"updated": "2026-12-09T14:39:08"
+"updated": "2026-12-11T17:52:09"
 }

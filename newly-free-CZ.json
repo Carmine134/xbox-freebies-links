@@ -1,5 +1,5 @@
 {
-"count": 6,
+"count": 8,
 "days": 21,
 "items": {
 "9MTG03VPTHS8": {
@@ -12,10 +12,20 @@
 "free_since": "2026-11-24",
 "title": "Darwin Project"
 },
-"9P1Q7540BNKT": {
+"9N9Q8VFJL1NF": {
 "currency": "CZK",
-"free_since": "2026-11-19",
-"title": "You're Nuts! Friend's Pass"
+"free_since": "2026-12-11",
+"title": "Golf Orbit: Perfect Swing"
+},
+"9NG0B3DF6W26": {
+"currency": "CZK",
+"free_since": "2026-12-11",
+"title": "Character Customization Item: Wings of Freedom Hoodie"
+},
+"9P7QN9KXLHCW": {
+"currency": "CZK",
+"free_since": "2026-12-11",
+"title": "Dying Light: The Beast - Action Hero Essentials"
 },
 "9PBCSPVH57N2": {
 "currency": "CZK",
@@ -34,5 +44,5 @@
 }
 },
 "market": "CZ",
-"updated": "2026-12-09T14:21:46"
+"updated": "2026-12-11T17:39:39"
 }

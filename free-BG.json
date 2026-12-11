@@ -1,5 +1,5 @@
 {
-"count": 1386,
+"count": 1390,
 "items": {
 "9MSNJ9K0K211": {
 "currency": "EUR",
@@ -600,6 +600,11 @@
 "currency": "EUR",
 "free_since": "",
 "title": "Captain Cat Demo"
+},
+"9MZKNK48W582": {
+"currency": "EUR",
+"free_since": "",
+"title": "EXODUS Demo"
 },
 "9MZKQP6VJ6BC": {
 "currency": "EUR",
@@ -1740,6 +1745,11 @@
 "currency": "EUR",
 "free_since": "",
 "title": "New York Mysteries 5: Power of Art"
+},
+"9N9Q8VFJL1NF": {
+"currency": "EUR",
+"free_since": "2026-12-11",
+"title": "Golf Orbit: Perfect Swing"
 },
 "9N9XNDQB8CL1": {
 "currency": "EUR",
@@ -5096,6 +5106,11 @@
 "free_since": "",
 "title": "Differences online: Find Object Game"
 },
+"9P7QN9KXLHCW": {
+"currency": "EUR",
+"free_since": "2026-12-11",
+"title": "Dying Light: The Beast - Action Hero Essentials"
+},
 "9P7WCVQG8Z6G": {
 "currency": "EUR",
 "free_since": "",
@@ -5295,6 +5310,11 @@
 "currency": "EUR",
 "free_since": "",
 "title": "The Texas Chain Saw Massacre - Chainsaw Skin Variants"
+},
+"9P9D4P7KJW13": {
+"currency": "EUR",
+"free_since": "",
+"title": "Pinball FX - Williams\u2122 Pinball Volume 11 Trial"
 },
 "9P9DH2VDXDSR": {
 "currency": "EUR",
@@ -6933,5 +6953,5 @@
 }
 },
 "market": "BG",
-"updated": "2026-12-09T14:56:38"
+"updated": "2026-12-11T18:04:54"
 }

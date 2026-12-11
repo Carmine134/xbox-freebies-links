@@ -1,5 +1,5 @@
 {
-"count": 13,
+"count": 6,
 "days": 21,
 "items": {
 "9MTG03VPTHS8": {
@@ -7,55 +7,20 @@
 "free_since": "2026-11-29",
 "title": "Arkheron Friend Pass"
 },
-"9MWF6N6SBWLM": {
+"9N9Q8VFJL1NF": {
 "currency": "RON",
-"free_since": "2026-11-18",
-"title": "Accessory: Pearl Earrings"
+"free_since": "2026-12-11",
+"title": "Golf Orbit: Perfect Swing"
 },
-"9MZPMVW0B1PZ": {
+"9P7QN9KXLHCW": {
 "currency": "RON",
-"free_since": "2026-11-18",
-"title": "Accessory: Ornament of Bonds"
-},
-"9N1WTD52MLBW": {
-"currency": "RON",
-"free_since": "2026-11-18",
-"title": "Accessory: Crystalline Ornament"
-},
-"9NCV72TM1LTG": {
-"currency": "RON",
-"free_since": "2026-11-18",
-"title": "Layered Armor for Simon: Wind Wyvern's Friend"
-},
-"9NG09Q6M2BGZ": {
-"currency": "RON",
-"free_since": "2026-11-18",
-"title": "Accessory: Royal Monocle"
-},
-"9NPF13F5MTGW": {
-"currency": "RON",
-"free_since": "2026-11-18",
-"title": "Accessory: Fang Talisman"
-},
-"9P1Q7540BNKT": {
-"currency": "RON",
-"free_since": "2026-11-19",
-"title": "You're Nuts! Friend's Pass"
+"free_since": "2026-12-11",
+"title": "Dying Light: The Beast - Action Hero Essentials"
 },
 "9PBCSPVH57N2": {
 "currency": "RON",
 "free_since": "2026-11-20",
 "title": "Geo Book"
-},
-"9PC26DZVF3SK": {
-"currency": "RON",
-"free_since": "2026-11-18",
-"title": "Accessory: Gold Circlet"
-},
-"9PHXXDLH4F4M": {
-"currency": "RON",
-"free_since": "2026-11-18",
-"title": "Accessory: Protective Band"
 },
 "9PLWW2VH40LM": {
 "currency": "RON",
@@ -69,5 +34,5 @@
 }
 },
 "market": "RO",
-"updated": "2026-12-09T14:47:33"
+"updated": "2026-12-11T17:58:31"
 }
