@@ -1,11 +1,16 @@
 {
-"count": 8,
+"count": 9,
 "days": 21,
 "items": {
 "9MTG03VPTHS8": {
 "currency": "GBP",
 "free_since": "2026-11-28",
 "title": "Arkheron Friend Pass"
+},
+"9N9Q8VFJL1NF": {
+"currency": "GBP",
+"free_since": "2026-12-11",
+"title": "Golf Orbit: Perfect Swing"
 },
 "9NG0B3DF6W26": {
 "currency": "GBP",
@@ -17,10 +22,10 @@
 "free_since": "2026-12-04",
 "title": "Pendant: ICHIRAN FELYNE\u30fbBLACK"
 },
-"9P1Q7540BNKT": {
+"9P7QN9KXLHCW": {
 "currency": "GBP",
-"free_since": "2026-11-19",
-"title": "You're Nuts! Friend's Pass"
+"free_since": "2026-12-11",
+"title": "Dying Light: The Beast - Action Hero Essentials"
 },
 "9PB27N1LQ43G": {
 "currency": "GBP",
@@ -44,5 +49,5 @@
 }
 },
 "market": "GB",
-"updated": "2026-12-10T15:49:50"
+"updated": "2026-12-11T16:42:54"
 }

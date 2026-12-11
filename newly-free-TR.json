@@ -1,11 +1,16 @@
 {
-"count": 8,
+"count": 10,
 "days": 21,
 "items": {
 "9MTG03VPTHS8": {
 "currency": "TRY",
 "free_since": "2026-11-28",
 "title": "Arkheron Friend Pass"
+},
+"9N9Q8VFJL1NF": {
+"currency": "TRY",
+"free_since": "2026-12-11",
+"title": "Golf Orbit: Perfect Swing"
 },
 "9NG0B3DF6W26": {
 "currency": "TRY",
@@ -21,6 +26,11 @@
 "currency": "TRY",
 "free_since": "2026-11-20",
 "title": "You're Nuts! Friend's Pass"
+},
+"9P7QN9KXLHCW": {
+"currency": "TRY",
+"free_since": "2026-12-11",
+"title": "Dying Light: The Beast - Action Hero Essentials"
 },
 "9PB27N1LQ43G": {
 "currency": "TRY",
@@ -44,5 +54,5 @@
 }
 },
 "market": "TR",
-"updated": "2026-12-10T15:33:22"
+"updated": "2026-12-11T16:30:24"
 }

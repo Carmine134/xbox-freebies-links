@@ -1,5 +1,5 @@
 {
-"count": 2590,
+"count": 2594,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "USD",
@@ -825,6 +825,11 @@
 "currency": "USD",
 "free_since": "",
 "title": "Captain Cat Demo"
+},
+"9MZKNK48W582": {
+"currency": "USD",
+"free_since": "",
+"title": "EXODUS Demo"
 },
 "9MZKQP6VJ6BC": {
 "currency": "USD",
@@ -2425,6 +2430,11 @@
 "currency": "USD",
 "free_since": "",
 "title": "New York Mysteries 5: Power of Art"
+},
+"9N9Q8VFJL1NF": {
+"currency": "USD",
+"free_since": "2026-12-11",
+"title": "Golf Orbit: Perfect Swing"
 },
 "9N9R3C5MLN96": {
 "currency": "USD",
@@ -5911,6 +5921,11 @@
 "free_since": "",
 "title": "HOT WHEELS UNLEASHED\u2122 2 - AcceleRacers Free Pack 2"
 },
+"9P0KHDZSGQH8": {
+"currency": "USD",
+"free_since": "",
+"title": "Monster Hunter Wilds: Ascendance Beta test"
+},
 "9P0KHZK4585D": {
 "currency": "USD",
 "free_since": "",
@@ -7191,6 +7206,11 @@
 "free_since": "",
 "title": "Differences online: Find Object Game"
 },
+"9P7QN9KXLHCW": {
+"currency": "USD",
+"free_since": "2026-12-11",
+"title": "Dying Light: The Beast - Action Hero Essentials"
+},
 "9P7TFWGM0XC4": {
 "currency": "USD",
 "free_since": "",
@@ -8294,7 +8314,7 @@
 "9PG4MHK4JMSB": {
 "currency": "USD",
 "free_since": "",
-"title": "EA SPORTS FC\u2122 27 Lite"
+"title": "EA SPORTS FC\u2122 27 - Free Trial"
 },
 "9PG4N5WH84M7": {
 "currency": "USD",
@@ -12953,5 +12973,5 @@
 }
 },
 "market": "US",
-"updated": "2026-12-10T15:24:51"
+"updated": "2026-12-11T16:24:09"
 }
