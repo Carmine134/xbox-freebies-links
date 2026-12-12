@@ -1,5 +1,5 @@
 {
-"count": 2485,
+"count": 2486,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "NOK",
@@ -2895,6 +2895,11 @@
 "currency": "NOK",
 "free_since": "",
 "title": "Into the Slimy Mines Demo"
+},
+"9ND8N4RW5GHX": {
+"currency": "NOK",
+"free_since": "2026-12-12",
+"title": "Path of Exile 2"
 },
 "9NDCKJ012ZF5": {
 "currency": "NOK",
@@ -12428,5 +12433,5 @@
 }
 },
 "market": "NO",
-"updated": "2026-12-11T16:36:46"
+"updated": "2026-12-12T15:58:10"
 }

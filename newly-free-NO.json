@@ -12,6 +12,11 @@
 "free_since": "2026-12-11",
 "title": "Golf Orbit: Perfect Swing"
 },
+"9ND8N4RW5GHX": {
+"currency": "NOK",
+"free_since": "2026-12-12",
+"title": "Path of Exile 2"
+},
 "9NG0B3DF6W26": {
 "currency": "NOK",
 "free_since": "2026-12-10",
@@ -32,11 +37,6 @@
 "free_since": "2026-12-04",
 "title": "Pendant: ICHIRAN FELYNE\u30fbRED"
 },
-"9PBCSPVH57N2": {
-"currency": "NOK",
-"free_since": "2026-11-20",
-"title": "Geo Book"
-},
 "9PLWW2VH40LM": {
 "currency": "NOK",
 "free_since": "2026-11-27",
@@ -49,5 +49,5 @@
 }
 },
 "market": "NO",
-"updated": "2026-12-11T16:36:46"
+"updated": "2026-12-12T15:58:10"
 }

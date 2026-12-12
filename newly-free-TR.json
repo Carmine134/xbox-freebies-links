@@ -1,5 +1,5 @@
 {
-"count": 10,
+"count": 9,
 "days": 21,
 "items": {
 "9MTG03VPTHS8": {
@@ -12,6 +12,11 @@
 "free_since": "2026-12-11",
 "title": "Golf Orbit: Perfect Swing"
 },
+"9ND8N4RW5GHX": {
+"currency": "TRY",
+"free_since": "2026-12-12",
+"title": "Path of Exile 2"
+},
 "9NG0B3DF6W26": {
 "currency": "TRY",
 "free_since": "2026-12-10",
@@ -22,11 +27,6 @@
 "free_since": "2026-12-04",
 "title": "Pendant: ICHIRAN FELYNE\u30fbBLACK"
 },
-"9P1Q7540BNKT": {
-"currency": "TRY",
-"free_since": "2026-11-20",
-"title": "You're Nuts! Friend's Pass"
-},
 "9P7QN9KXLHCW": {
 "currency": "TRY",
 "free_since": "2026-12-11",
@@ -36,11 +36,6 @@
 "currency": "TRY",
 "free_since": "2026-12-04",
 "title": "Pendant: ICHIRAN FELYNE\u30fbRED"
-},
-"9PBCSPVH57N2": {
-"currency": "TRY",
-"free_since": "2026-11-20",
-"title": "Geo Book"
 },
 "9PLWW2VH40LM": {
 "currency": "TRY",
@@ -54,5 +49,5 @@
 }
 },
 "market": "TR",
-"updated": "2026-12-11T16:30:24"
+"updated": "2026-12-12T15:49:12"
 }
