@@ -57866,6 +57866,16 @@
     "price": null,
     "title": "Dragon Ball: Warriors on Earth Pack"
    },
+   "9MZKNK48W582": {
+    "achievements": false,
+    "checked": "2026-12-12",
+    "currency": "USD",
+    "free": true,
+    "kind": "Game",
+    "price": 0.0,
+    "title": "EXODUS Demo",
+    "trial": false
+   },
    "9MZKQP6VJ6BC": {
     "checked": "2026-12-11",
     "currency": "USD",
@@ -61539,6 +61549,16 @@
     "kind": "Durable",
     "price": null,
     "title": "We Love Katamari REROLL+ Royal Reverie - Little Prince Costume"
+   },
+   "9N9Q8VFJL1NF": {
+    "achievements": true,
+    "checked": "2026-12-12",
+    "currency": "USD",
+    "free": true,
+    "kind": "Game",
+    "price": 0.0,
+    "title": "Golf Orbit: Perfect Swing",
+    "trial": false
    },
    "9N9QM2V4P4J1": {
     "checked": "2026-12-11",
@@ -69574,6 +69594,16 @@
     "price": 0.0,
     "title": "HOT WHEELS UNLEASHED\u2122 2 - AcceleRacers Free Pack 2"
    },
+   "9P0KHDZSGQH8": {
+    "achievements": false,
+    "checked": "2026-12-12",
+    "currency": "USD",
+    "free": true,
+    "kind": "Game",
+    "price": 0.0,
+    "title": "Monster Hunter Wilds: Ascendance Beta test",
+    "trial": false
+   },
    "9P0KHZK4585D": {
     "checked": "2026-10-19",
     "currency": "USD",
@@ -72471,6 +72501,16 @@
     "kind": "Game",
     "price": 0.0,
     "title": "Differences online: Find Object Game",
+    "trial": false
+   },
+   "9P7QN9KXLHCW": {
+    "achievements": false,
+    "checked": "2026-12-12",
+    "currency": "USD",
+    "free": true,
+    "kind": "Durable",
+    "price": 0.0,
+    "title": "Dying Light: The Beast - Action Hero Essentials",
     "trial": false
    },
    "9P7TSFN5ZP47": {
@@ -76928,7 +76968,7 @@
    },
    "9PMKVFQWZR2Q": {
     "achievements": false,
-    "checked": "2026-12-02",
+    "checked": "2026-12-12",
     "currency": "USD",
     "free": true,
     "kind": "Game",
@@ -86845,5 +86885,5 @@
    }
   }
  },
- "updated": "2026-12-11T17:15:06"
+ "updated": "2026-12-12T12:09:27"
 }
