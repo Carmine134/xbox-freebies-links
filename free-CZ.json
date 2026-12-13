@@ -1,5 +1,5 @@
 {
-"count": 2388,
+"count": 2389,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "CZK",
@@ -2836,6 +2836,11 @@
 "free_since": "",
 "title": "Into the Slimy Mines Demo"
 },
+"9ND8N4RW5GHX": {
+"currency": "CZK",
+"free_since": "2026-12-13",
+"title": "Path of Exile 2"
+},
 "9NDCKJ012ZF5": {
 "currency": "CZK",
 "free_since": "",
@@ -4595,6 +4600,11 @@
 "currency": "CZK",
 "free_since": "",
 "title": "Tales of Arise - Eerie Echoes Training Grounds"
+},
+"9NS6W9MBJHBC": {
+"currency": "CZK",
+"free_since": "",
+"title": "RAZRYV Card Game"
 },
 "9NS8G9QGFQQP": {
 "currency": "CZK",
@@ -6720,11 +6730,6 @@
 "currency": "CZK",
 "free_since": "",
 "title": "Differences online: Find Object Game"
-},
-"9P7QN9KXLHCW": {
-"currency": "CZK",
-"free_since": "2026-12-11",
-"title": "Dying Light: The Beast - Action Hero Essentials"
 },
 "9P7TSFN5ZP47": {
 "currency": "CZK",
@@ -11943,5 +11948,5 @@
 }
 },
 "market": "CZ",
-"updated": "2026-12-11T17:39:39"
+"updated": "2026-12-13T16:10:03"
 }

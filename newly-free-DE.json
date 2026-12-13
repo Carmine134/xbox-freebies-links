@@ -1,5 +1,5 @@
 {
-"count": 9,
+"count": 7,
 "days": 21,
 "items": {
 "9MTG03VPTHS8": {
@@ -17,25 +17,15 @@
 "free_since": "2026-12-11",
 "title": "Golf Orbit: Perfect Swing"
 },
+"9ND8N4RW5GHX": {
+"currency": "EUR",
+"free_since": "2026-12-13",
+"title": "Path of Exile 2"
+},
 "9NG0B3DF6W26": {
 "currency": "EUR",
 "free_since": "2026-12-11",
 "title": "Character Customization Item: Wings of Freedom Hoodie"
-},
-"9P1Q7540BNKT": {
-"currency": "EUR",
-"free_since": "2026-11-20",
-"title": "You're Nuts! Friend's Pass"
-},
-"9P7QN9KXLHCW": {
-"currency": "EUR",
-"free_since": "2026-12-11",
-"title": "Dying Light: The Beast - Action Hero Essentials"
-},
-"9PBCSPVH57N2": {
-"currency": "EUR",
-"free_since": "2026-11-20",
-"title": "Geo Book"
 },
 "9PLWW2VH40LM": {
 "currency": "EUR",
@@ -49,5 +39,5 @@
 }
 },
 "market": "DE",
-"updated": "2026-12-11T17:14:29"
+"updated": "2026-12-13T15:50:26"
 }
