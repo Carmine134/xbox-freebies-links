@@ -4626,6 +4626,11 @@
 "free_since": "",
 "title": "Tales of Arise - Eerie Echoes Training Grounds"
 },
+"9NS6W9MBJHBC": {
+"currency": "TRY",
+"free_since": "",
+"title": "RAZRYV Card Game"
+},
 "9NS8G9QGFQQP": {
 "currency": "TRY",
 "free_since": "",
@@ -6790,11 +6795,6 @@
 "currency": "TRY",
 "free_since": "",
 "title": "Differences online: Find Object Game"
-},
-"9P7QN9KXLHCW": {
-"currency": "TRY",
-"free_since": "2026-12-11",
-"title": "Dying Light: The Beast - Action Hero Essentials"
 },
 "9P7TSFN5ZP47": {
 "currency": "TRY",
@@ -11668,5 +11668,5 @@
 }
 },
 "market": "TR",
-"updated": "2026-12-12T15:49:12"
+"updated": "2026-12-13T15:03:38"
 }
