@@ -1,5 +1,5 @@
 {
-"count": 2595,
+"count": 2597,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "USD",
@@ -3196,6 +3196,11 @@
 "free_since": "",
 "title": "Imperator: Rome - The Punic Wars Content Pack"
 },
+"9NF3PLMXWTP7": {
+"currency": "USD",
+"free_since": "",
+"title": "Chess for Xbox & Windows"
+},
 "9NF4TB7XRQXX": {
 "currency": "USD",
 "free_since": "",
@@ -4980,6 +4985,11 @@
 "currency": "USD",
 "free_since": "",
 "title": "Tales of Arise - Eerie Echoes Training Grounds"
+},
+"9NS6W9MBJHBC": {
+"currency": "USD",
+"free_since": "",
+"title": "RAZRYV Card Game"
 },
 "9NS8G9QGFQQP": {
 "currency": "USD",
@@ -7211,11 +7221,6 @@
 "free_since": "",
 "title": "Differences online: Find Object Game"
 },
-"9P7QN9KXLHCW": {
-"currency": "USD",
-"free_since": "2026-12-11",
-"title": "Dying Light: The Beast - Action Hero Essentials"
-},
 "9P7TFWGM0XC4": {
 "currency": "USD",
 "free_since": "",
@@ -7880,6 +7885,11 @@
 "currency": "USD",
 "free_since": "",
 "title": "Yakuza Kiwami 3 & Dark Ties Demo"
+},
+"9PCP1D7SKJ4B": {
+"currency": "USD",
+"free_since": "",
+"title": "Haunted Places: Echoes of Brazil"
 },
 "9PCPCXR8ZWXG": {
 "currency": "USD",
@@ -12978,5 +12988,5 @@
 }
 },
 "market": "US",
-"updated": "2026-12-12T15:40:16"
+"updated": "2026-12-14T15:44:00"
 }

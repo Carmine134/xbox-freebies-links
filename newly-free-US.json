@@ -1,5 +1,5 @@
 {
-"count": 9,
+"count": 8,
 "days": 21,
 "items": {
 "9MTG03VPTHS8": {
@@ -27,11 +27,6 @@
 "free_since": "2026-12-04",
 "title": "Pendant: ICHIRAN FELYNE\u30fbBLACK"
 },
-"9P7QN9KXLHCW": {
-"currency": "USD",
-"free_since": "2026-12-11",
-"title": "Dying Light: The Beast - Action Hero Essentials"
-},
 "9PB27N1LQ43G": {
 "currency": "USD",
 "free_since": "2026-12-04",
@@ -49,5 +44,5 @@
 }
 },
 "market": "US",
-"updated": "2026-12-12T15:40:16"
+"updated": "2026-12-14T15:44:00"
 }
