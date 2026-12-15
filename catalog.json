@@ -63228,6 +63228,16 @@
     "price": 0.0,
     "title": "World of Warships \u2014 Anniversary Cosmetic Pack"
    },
+   "9NF3PLMXWTP7": {
+    "achievements": false,
+    "checked": "2026-12-15",
+    "currency": "USD",
+    "free": true,
+    "kind": "Game",
+    "price": 0.0,
+    "title": "Chess for Xbox & Windows",
+    "trial": false
+   },
    "9NF4TB7XRQXX": {
     "checked": "2026-10-13",
     "currency": "USD",
@@ -67367,6 +67377,16 @@
     "kind": "Game",
     "price": 0.0,
     "title": "Aeterna Lucis Demo",
+    "trial": false
+   },
+   "9NS6W9MBJHBC": {
+    "achievements": false,
+    "checked": "2026-12-15",
+    "currency": "USD",
+    "free": true,
+    "kind": "Game",
+    "price": 0.0,
+    "title": "RAZRYV Card Game",
     "trial": false
    },
    "9NS89M89PPNL": {
@@ -74069,6 +74089,16 @@
     "kind": "Game",
     "price": 0.0,
     "title": "Yakuza Kiwami 3 & Dark Ties Demo",
+    "trial": false
+   },
+   "9PCP1D7SKJ4B": {
+    "achievements": false,
+    "checked": "2026-12-15",
+    "currency": "USD",
+    "free": true,
+    "kind": "Durable",
+    "price": 0.0,
+    "title": "Haunted Places: Echoes of Brazil",
     "trial": false
    },
    "9PCP3P5L7ZT2": {
@@ -86895,5 +86925,5 @@
    }
   }
  },
- "updated": "2026-12-14T16:28:12"
+ "updated": "2026-12-15T12:08:46"
 }
