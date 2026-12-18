@@ -1,11 +1,16 @@
 {
-"count": 8,
+"count": 9,
 "days": 21,
 "items": {
 "9MTG03VPTHS8": {
 "currency": "TRY",
 "free_since": "2026-11-28",
 "title": "Arkheron Friend Pass"
+},
+"9MZNNZSZ06SJ": {
+"currency": "TRY",
+"free_since": "2026-12-18",
+"title": "Fiesta Online (Game Preview)"
 },
 "9N9Q8VFJL1NF": {
 "currency": "TRY",
@@ -44,5 +49,5 @@
 }
 },
 "market": "TR",
-"updated": "2026-12-14T15:56:49"
+"updated": "2026-12-18T06:34:38"
 }

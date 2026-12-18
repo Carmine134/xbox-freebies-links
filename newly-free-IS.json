@@ -1,11 +1,16 @@
 {
-"count": 5,
+"count": 6,
 "days": 21,
 "items": {
 "9MTG03VPTHS8": {
 "currency": "ISK",
 "free_since": "2026-11-29",
 "title": "Arkheron Friend Pass"
+},
+"9MZNNZSZ06SJ": {
+"currency": "ISK",
+"free_since": "2026-12-18",
+"title": "Fiesta Online (Game Preview)"
 },
 "9N9Q8VFJL1NF": {
 "currency": "ISK",
@@ -29,5 +34,5 @@
 }
 },
 "market": "IS",
-"updated": "2026-12-13T15:54:57"
+"updated": "2026-12-18T06:37:46"
 }
