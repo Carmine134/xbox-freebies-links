@@ -58464,6 +58464,16 @@
     "price": 0.0,
     "title": "StickType Color Variant DLC"
    },
+   "9N0ZC0416S5D": {
+    "achievements": false,
+    "checked": "2026-12-19",
+    "currency": "USD",
+    "free": true,
+    "kind": "Game",
+    "price": 0.0,
+    "title": "Panzer Dragoon II Zwei: Remake Demo",
+    "trial": false
+   },
    "9N106VK31ZTS": {
     "checked": "2026-12-19",
     "currency": "USD",
@@ -87105,5 +87115,5 @@
    }
   }
  },
- "updated": "2026-12-19T07:04:26"
+ "updated": "2026-12-19T12:02:07"
 }
