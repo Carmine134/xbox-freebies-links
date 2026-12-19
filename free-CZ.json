@@ -1,5 +1,5 @@
 {
-"count": 2383,
+"count": 2385,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "CZK",
@@ -1040,6 +1040,11 @@
 "currency": "CZK",
 "free_since": "",
 "title": "StickType Color Variant DLC"
+},
+"9N0ZC0416S5D": {
+"currency": "CZK",
+"free_since": "",
+"title": "Panzer Dragoon II Zwei: Remake Demo"
 },
 "9N10M02XT4N9": {
 "currency": "CZK",
@@ -4700,6 +4705,11 @@
 "currency": "CZK",
 "free_since": "",
 "title": "eFootball\u2122"
+},
+"9NT38J2PGJLR": {
+"currency": "CZK",
+"free_since": "2026-12-19",
+"title": "Call of Duty\u00ae: Modern Warfare\u00ae 4 - Free Trial"
 },
 "9NT3C9NBSDDK": {
 "currency": "CZK",
@@ -11918,5 +11928,5 @@
 }
 },
 "market": "CZ",
-"updated": "2026-12-18T06:40:08"
+"updated": "2026-12-19T06:12:57"
 }

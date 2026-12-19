@@ -1,5 +1,5 @@
 {
-"count": 1393,
+"count": 1395,
 "items": {
 "9MSNJ9K0K211": {
 "currency": "RON",
@@ -835,6 +835,11 @@
 "currency": "RON",
 "free_since": "",
 "title": "StickType Color Variant DLC"
+},
+"9N0ZC0416S5D": {
+"currency": "RON",
+"free_since": "",
+"title": "Panzer Dragoon II Zwei: Remake Demo"
 },
 "9N10M02XT4N9": {
 "currency": "RON",
@@ -3610,6 +3615,11 @@
 "currency": "RON",
 "free_since": "",
 "title": "eFootball\u2122"
+},
+"9NT38J2PGJLR": {
+"currency": "RON",
+"free_since": "2026-12-19",
+"title": "Call of Duty\u00ae: Modern Warfare\u00ae 4 - Free Trial"
 },
 "9NT3C9NBSDDK": {
 "currency": "RON",
@@ -6968,5 +6978,5 @@
 }
 },
 "market": "RO",
-"updated": "2026-12-18T06:42:25"
+"updated": "2026-12-19T06:15:06"
 }

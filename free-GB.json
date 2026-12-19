@@ -1,5 +1,5 @@
 {
-"count": 2501,
+"count": 2503,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "GBP",
@@ -1060,6 +1060,11 @@
 "currency": "GBP",
 "free_since": "",
 "title": "StickType Color Variant DLC"
+},
+"9N0ZC0416S5D": {
+"currency": "GBP",
+"free_since": "",
+"title": "Panzer Dragoon II Zwei: Remake Demo"
 },
 "9N10M02XT4N9": {
 "currency": "GBP",
@@ -4855,6 +4860,11 @@
 "currency": "GBP",
 "free_since": "",
 "title": "Metro Racer"
+},
+"9NT38J2PGJLR": {
+"currency": "GBP",
+"free_since": "2026-12-19",
+"title": "Call of Duty\u00ae: Modern Warfare\u00ae 4 - Free Trial"
 },
 "9NT3C9NBSDDK": {
 "currency": "GBP",
@@ -12508,5 +12518,5 @@
 }
 },
 "market": "GB",
-"updated": "2026-12-18T06:36:13"
+"updated": "2026-12-19T06:09:17"
 }
