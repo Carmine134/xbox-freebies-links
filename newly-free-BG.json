@@ -1,5 +1,5 @@
 {
-"count": 6,
+"count": 7,
 "days": 21,
 "items": {
 "9MTG03VPTHS8": {
@@ -22,6 +22,11 @@
 "free_since": "2026-12-13",
 "title": "Path of Exile 2"
 },
+"9NMSM9FHGQX4": {
+"currency": "EUR",
+"free_since": "2026-12-20",
+"title": "Bebok Invasion"
+},
 "9NT38J2PGJLR": {
 "currency": "EUR",
 "free_since": "2026-12-19",
@@ -34,5 +39,5 @@
 }
 },
 "market": "BG",
-"updated": "2026-12-19T06:15:48"
+"updated": "2026-12-20T06:24:59"
 }

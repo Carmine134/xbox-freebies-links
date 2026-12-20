@@ -1,5 +1,5 @@
 {
-"count": 2392,
+"count": 2394,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "EUR",
@@ -3931,6 +3931,11 @@
 "free_since": "",
 "title": "Fuga: Melodies of Steel 2 - Demo"
 },
+"9NMSM9FHGQX4": {
+"currency": "EUR",
+"free_since": "2026-12-20",
+"title": "Bebok Invasion"
+},
 "9NMV0VWC4DXX": {
 "currency": "EUR",
 "free_since": "",
@@ -6995,6 +7000,11 @@
 "currency": "EUR",
 "free_since": "",
 "title": "Pinball FX - Secrets & Shadows Pack Trial"
+},
+"9P9TNGVTM135": {
+"currency": "EUR",
+"free_since": "",
+"title": "CarX Street \u2014 Anniversary add-on"
 },
 "9P9V23880B90": {
 "currency": "EUR",
@@ -11963,5 +11973,5 @@
 }
 },
 "market": "DE",
-"updated": "2026-12-19T06:08:32"
+"updated": "2026-12-20T06:16:41"
 }

@@ -1,5 +1,5 @@
 {
-"count": 2590,
+"count": 2592,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "USD",
@@ -4261,6 +4261,11 @@
 "free_since": "",
 "title": "Clicker Bugs Attack"
 },
+"9NMSM9FHGQX4": {
+"currency": "USD",
+"free_since": "2026-12-20",
+"title": "Bebok Invasion"
+},
 "9NMV0VWC4DXX": {
 "currency": "USD",
 "free_since": "",
@@ -7560,6 +7565,11 @@
 "currency": "USD",
 "free_since": "",
 "title": "Pinball FX - Secrets & Shadows Pack Trial"
+},
+"9P9TNGVTM135": {
+"currency": "USD",
+"free_since": "",
+"title": "CarX Street \u2014 Anniversary add-on"
 },
 "9P9TR843ZLT3": {
 "currency": "USD",
@@ -12953,5 +12963,5 @@
 }
 },
 "market": "US",
-"updated": "2026-12-19T06:07:04"
+"updated": "2026-12-20T06:15:01"
 }

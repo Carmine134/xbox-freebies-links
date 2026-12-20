@@ -1,5 +1,5 @@
 {
-"count": 2429,
+"count": 2431,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "DKK",
@@ -3966,6 +3966,11 @@
 "free_since": "",
 "title": "Knowledge, or know Lady Demo"
 },
+"9NMSM9FHGQX4": {
+"currency": "DKK",
+"free_since": "2026-12-20",
+"title": "Bebok Invasion"
+},
 "9NMV0VWC4DXX": {
 "currency": "DKK",
 "free_since": "",
@@ -7070,6 +7075,11 @@
 "currency": "DKK",
 "free_since": "",
 "title": "Pinball FX - Secrets & Shadows Pack Trial"
+},
+"9P9TNGVTM135": {
+"currency": "DKK",
+"free_since": "",
+"title": "CarX Street \u2014 Anniversary add-on"
 },
 "9P9V23880B90": {
 "currency": "DKK",
@@ -12148,5 +12158,5 @@
 }
 },
 "market": "DK",
-"updated": "2026-12-19T06:14:25"
+"updated": "2026-12-20T06:23:20"
 }
