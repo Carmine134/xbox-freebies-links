@@ -65778,6 +65778,16 @@
     "title": "Clicker Bugs Attack",
     "trial": false
    },
+   "9NMSM9FHGQX4": {
+    "achievements": false,
+    "checked": "2026-12-20",
+    "currency": "USD",
+    "free": true,
+    "kind": "Game",
+    "price": 0.0,
+    "title": "Bebok Invasion",
+    "trial": false
+   },
    "9NMV0VWC4DXX": {
     "checked": "2026-12-20",
     "currency": "USD",
@@ -73544,6 +73554,16 @@
     "kind": "Durable",
     "price": 0.0,
     "title": "Pinball FX - Secrets & Shadows Pack Trial"
+   },
+   "9P9TNGVTM135": {
+    "achievements": false,
+    "checked": "2026-12-20",
+    "currency": "USD",
+    "free": true,
+    "kind": "Durable",
+    "price": 0.0,
+    "title": "CarX Street \u2014 Anniversary add-on",
+    "trial": false
    },
    "9P9TR843ZLT3": {
     "checked": "2026-10-22",
@@ -87115,5 +87135,5 @@
    }
   }
  },
- "updated": "2026-12-20T07:12:45"
+ "updated": "2026-12-20T12:01:17"
 }
