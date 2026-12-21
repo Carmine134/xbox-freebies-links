@@ -1,12 +1,7 @@
 {
-"count": 8,
+"count": 6,
 "days": 21,
 "items": {
-"9MTG03VPTHS8": {
-"currency": "HUF",
-"free_since": "2026-11-29",
-"title": "Arkheron Friend Pass"
-},
 "9MZNNZSZ06SJ": {
 "currency": "HUF",
 "free_since": "2026-12-18",
@@ -27,11 +22,6 @@
 "free_since": "2026-12-11",
 "title": "Character Customization Item: Wings of Freedom Hoodie"
 },
-"9NMSM9FHGQX4": {
-"currency": "HUF",
-"free_since": "2026-12-20",
-"title": "Bebok Invasion"
-},
 "9NT38J2PGJLR": {
 "currency": "HUF",
 "free_since": "2026-12-19",
@@ -44,5 +34,5 @@
 }
 },
 "market": "HU",
-"updated": "2026-12-20T06:20:03"
+"updated": "2026-12-21T07:15:28"
 }

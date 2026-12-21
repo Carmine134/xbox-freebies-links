@@ -1,5 +1,5 @@
 {
-"count": 1397,
+"count": 1395,
 "items": {
 "9MSNJ9K0K211": {
 "currency": "RON",
@@ -1546,11 +1546,6 @@
 "free_since": "",
 "title": "Pinball FX - Swords of Fury\u2122\ufe0f Trial"
 },
-"9N7BKZJZG9T2": {
-"currency": "RON",
-"free_since": "",
-"title": "Pinball FX - MY LITTLE PONY Pinball Trial"
-},
 "9N7C45CRB5M4": {
 "currency": "RON",
 "free_since": "",
@@ -3060,11 +3055,6 @@
 "currency": "RON",
 "free_since": "",
 "title": "Knowledge, or know Lady Demo"
-},
-"9NMSM9FHGQX4": {
-"currency": "RON",
-"free_since": "2026-12-20",
-"title": "Bebok Invasion"
 },
 "9NMV0VWC4DXX": {
 "currency": "RON",
@@ -6988,5 +6978,5 @@
 }
 },
 "market": "RO",
-"updated": "2026-12-20T06:24:09"
+"updated": "2026-12-21T07:19:58"
 }

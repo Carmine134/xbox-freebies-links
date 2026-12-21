@@ -1,5 +1,5 @@
 {
-"count": 1441,
+"count": 1439,
 "items": {
 "9MSNJ9K0K211": {
 "currency": "ISK",
@@ -1566,11 +1566,6 @@
 "free_since": "",
 "title": "Pinball FX - Swords of Fury\u2122\ufe0f Trial"
 },
-"9N7BKZJZG9T2": {
-"currency": "ISK",
-"free_since": "",
-"title": "Pinball FX - MY LITTLE PONY Pinball Trial"
-},
 "9N7C45CRB5M4": {
 "currency": "ISK",
 "free_since": "",
@@ -3125,11 +3120,6 @@
 "currency": "ISK",
 "free_since": "",
 "title": "Knowledge, or know Lady Demo"
-},
-"9NMSM9FHGQX4": {
-"currency": "ISK",
-"free_since": "2026-12-20",
-"title": "Bebok Invasion"
 },
 "9NMV0VWC4DXX": {
 "currency": "ISK",
@@ -7208,5 +7198,5 @@
 }
 },
 "market": "IS",
-"updated": "2026-12-20T06:19:13"
+"updated": "2026-12-21T07:14:36"
 }
