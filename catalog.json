@@ -56508,6 +56508,16 @@
     "price": null,
     "title": "AI: THE SOMNIUM FILES - nirvanA Initiative DLC Hot Dog Costume Set"
    },
+   "9MVFGT03XK7F": {
+    "achievements": false,
+    "checked": "2026-12-22",
+    "currency": "USD",
+    "free": true,
+    "kind": "Durable",
+    "price": 0.0,
+    "title": "Train Sim World\u00ae 7: Metrolink Holiday Train Pack",
+    "trial": false
+   },
    "9MVG4XH77J0R": {
     "checked": "2026-12-22",
     "currency": "",
@@ -62829,6 +62839,16 @@
     "kind": "Application",
     "price": 24.99,
     "title": "Halo 3"
+   },
+   "9ND1VZ2CK6N3": {
+    "achievements": false,
+    "checked": "2026-12-22",
+    "currency": "USD",
+    "free": true,
+    "kind": "Durable",
+    "price": 0.0,
+    "title": "Avatar Legends: The Fighting Game - Tagah Character Pack",
+    "trial": false
    },
    "9ND31K0WF16T": {
     "checked": "2026-12-22",
@@ -76781,6 +76801,16 @@
     "title": "Partytrack",
     "trial": false
    },
+   "9PLCHBWDGJN2": {
+    "achievements": false,
+    "checked": "2026-12-22",
+    "currency": "USD",
+    "free": true,
+    "kind": "Durable",
+    "price": 0.0,
+    "title": "PRAGMATA: CUPNOODLES PACK",
+    "trial": false
+   },
    "9PLDMP0MCZ94": {
     "checked": "2026-12-22",
     "currency": "USD",
@@ -77198,7 +77228,7 @@
    },
    "9PMKVFQWZR2Q": {
     "achievements": false,
-    "checked": "2026-12-12",
+    "checked": "2026-12-22",
     "currency": "USD",
     "free": true,
     "kind": "Game",
@@ -87135,5 +87165,5 @@
    }
   }
  },
- "updated": "2026-12-22T08:03:31"
+ "updated": "2026-12-22T12:07:41"
 }
