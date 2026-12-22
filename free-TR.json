@@ -1,5 +1,5 @@
 {
-"count": 2327,
+"count": 2330,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "TRY",
@@ -260,6 +260,11 @@
 "currency": "TRY",
 "free_since": "",
 "title": "FS22: AGI Pack (PC)"
+},
+"9MVFGT03XK7F": {
+"currency": "TRY",
+"free_since": "2026-12-22",
+"title": "Train Sim World\u00ae 7: Metrolink Holiday Train Pack"
 },
 "9MVGK3658C3Z": {
 "currency": "TRY",
@@ -1054,7 +1059,7 @@
 "9N0ZC0416S5D": {
 "currency": "TRY",
 "free_since": "",
-"title": "Panzer Dragoon II Zwei: Remake Demo"
+"title": "Panzer Dragoon Zwei: Remake Demo"
 },
 "9N10M02XT4N9": {
 "currency": "TRY",
@@ -2830,6 +2835,11 @@
 "currency": "TRY",
 "free_since": "",
 "title": "Radiant: Guardians Of Light Demo"
+},
+"9ND1VZ2CK6N3": {
+"currency": "TRY",
+"free_since": "",
+"title": "Avatar Legends: The Fighting Game - Tagah Character Pack"
 },
 "9ND31K0WF16T": {
 "currency": "TRY",
@@ -4735,11 +4745,6 @@
 "currency": "TRY",
 "free_since": "",
 "title": "Metro Racer"
-},
-"9NT38J2PGJLR": {
-"currency": "TRY",
-"free_since": "2026-12-19",
-"title": "Call of Duty\u00ae: Modern Warfare\u00ae 4 - Free Trial"
 },
 "9NT3C9NBSDDK": {
 "currency": "TRY",
@@ -8356,6 +8361,11 @@
 "free_since": "",
 "title": "Space Science Investigations"
 },
+"9PKZ19BRP8X2": {
+"currency": "TRY",
+"free_since": "2026-12-22",
+"title": "The Zibbo Show demo"
+},
 "9PKZJ68LMZ5Z": {
 "currency": "TRY",
 "free_since": "",
@@ -8390,6 +8400,11 @@
 "currency": "TRY",
 "free_since": "",
 "title": "Partytrack"
+},
+"9PLCHBWDGJN2": {
+"currency": "TRY",
+"free_since": "",
+"title": "PRAGMATA: CUPNOODLES PACK"
 },
 "9PLFMN1C160R": {
 "currency": "TRY",
@@ -11638,5 +11653,5 @@
 }
 },
 "market": "TR",
-"updated": "2026-12-21T07:11:07"
+"updated": "2026-12-22T07:38:21"
 }

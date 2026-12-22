@@ -1,7 +1,12 @@
 {
-"count": 5,
+"count": 6,
 "days": 21,
 "items": {
+"9MVFGT03XK7F": {
+"currency": "RON",
+"free_since": "2026-12-22",
+"title": "Train Sim World\u00ae 7: Metrolink Holiday Train Pack"
+},
 "9MZNNZSZ06SJ": {
 "currency": "RON",
 "free_since": "2026-12-18",
@@ -17,10 +22,10 @@
 "free_since": "2026-12-13",
 "title": "Path of Exile 2"
 },
-"9NT38J2PGJLR": {
+"9PKZ19BRP8X2": {
 "currency": "RON",
-"free_since": "2026-12-19",
-"title": "Call of Duty\u00ae: Modern Warfare\u00ae 4 - Free Trial"
+"free_since": "2026-12-22",
+"title": "The Zibbo Show demo"
 },
 "9PMH53T71WBB": {
 "currency": "RON",
@@ -29,5 +34,5 @@
 }
 },
 "market": "RO",
-"updated": "2026-12-21T07:19:58"
+"updated": "2026-12-22T07:47:28"
 }

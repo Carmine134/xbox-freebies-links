@@ -1,7 +1,12 @@
 {
-"count": 6,
+"count": 7,
 "days": 21,
 "items": {
+"9MVFGT03XK7F": {
+"currency": "DKK",
+"free_since": "2026-12-22",
+"title": "Train Sim World\u00ae 7: Metrolink Holiday Train Pack"
+},
 "9MZNNZSZ06SJ": {
 "currency": "DKK",
 "free_since": "2026-12-18",
@@ -22,10 +27,10 @@
 "free_since": "2026-12-11",
 "title": "Character Customization Item: Wings of Freedom Hoodie"
 },
-"9NT38J2PGJLR": {
+"9PKZ19BRP8X2": {
 "currency": "DKK",
-"free_since": "2026-12-19",
-"title": "Call of Duty\u00ae: Modern Warfare\u00ae 4 - Free Trial"
+"free_since": "2026-12-22",
+"title": "The Zibbo Show demo"
 },
 "9PMH53T71WBB": {
 "currency": "DKK",
@@ -34,5 +39,5 @@
 }
 },
 "market": "DK",
-"updated": "2026-12-21T07:19:04"
+"updated": "2026-12-22T07:46:33"
 }
