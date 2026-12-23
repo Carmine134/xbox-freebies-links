@@ -1,5 +1,5 @@
 {
-"count": 1394,
+"count": 1395,
 "items": {
 "9MSNJ9K0K211": {
 "currency": "EUR",
@@ -3445,6 +3445,11 @@
 "currency": "EUR",
 "free_since": "",
 "title": "Qi Fire: Beginning of Dreams"
+},
+"9NRJ0GKXR8DD": {
+"currency": "EUR",
+"free_since": "",
+"title": "Ever After Again: A Stories Adventure Demo"
 },
 "9NRKB32PB1Z4": {
 "currency": "EUR",
@@ -6973,5 +6978,5 @@
 }
 },
 "market": "BG",
-"updated": "2026-12-22T07:48:21"
+"updated": "2026-12-23T07:19:57"
 }

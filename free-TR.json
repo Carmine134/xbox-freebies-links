@@ -1,5 +1,5 @@
 {
-"count": 2330,
+"count": 2331,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "TRY",
@@ -4505,6 +4505,11 @@
 "currency": "TRY",
 "free_since": "",
 "title": "Qi Fire: Beginning of Dreams"
+},
+"9NRJ0GKXR8DD": {
+"currency": "TRY",
+"free_since": "",
+"title": "Ever After Again: A Stories Adventure Demo"
 },
 "9NRJSW9ZPCTR": {
 "currency": "TRY",
@@ -11653,5 +11658,5 @@
 }
 },
 "market": "TR",
-"updated": "2026-12-22T07:38:21"
+"updated": "2026-12-23T07:09:07"
 }

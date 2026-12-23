@@ -1,5 +1,5 @@
 {
-"count": 2431,
+"count": 2432,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "SEK",
@@ -4495,6 +4495,11 @@
 "currency": "SEK",
 "free_since": "",
 "title": "Qi Fire: Beginning of Dreams"
+},
+"9NRJ0GKXR8DD": {
+"currency": "SEK",
+"free_since": "",
+"title": "Ever After Again: A Stories Adventure Demo"
 },
 "9NRJSW9ZPCTR": {
 "currency": "SEK",
@@ -12158,5 +12163,5 @@
 }
 },
 "market": "SE",
-"updated": "2026-12-22T07:45:39"
+"updated": "2026-12-23T07:17:16"
 }
