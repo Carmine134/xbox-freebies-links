@@ -67176,6 +67176,16 @@
     "title": "Qi Fire: Beginning of Dreams",
     "trial": false
    },
+   "9NRJ0GKXR8DD": {
+    "achievements": true,
+    "checked": "2026-12-23",
+    "currency": "USD",
+    "free": true,
+    "kind": "Game",
+    "price": 0.0,
+    "title": "Ever After Again: A Stories Adventure Demo",
+    "trial": false
+   },
    "9NRJSW9ZPCTR": {
     "checked": "2026-12-23",
     "currency": "USD",
@@ -87165,5 +87175,5 @@
    }
   }
  },
- "updated": "2026-12-23T07:57:51"
+ "updated": "2026-12-23T12:05:15"
 }
