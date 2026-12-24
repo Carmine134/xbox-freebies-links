@@ -1,5 +1,5 @@
 {
-"count": 9,
+"count": 8,
 "days": 21,
 "items": {
 "9MVFGT03XK7F": {
@@ -21,11 +21,6 @@
 "currency": "GBP",
 "free_since": "2026-12-12",
 "title": "Path of Exile 2"
-},
-"9NG0B3DF6W26": {
-"currency": "GBP",
-"free_since": "2026-12-10",
-"title": "Character Customization Item: Wings of Freedom Hoodie"
 },
 "9NMBXNLT82LK": {
 "currency": "GBP",
@@ -49,5 +44,5 @@
 }
 },
 "market": "GB",
-"updated": "2026-12-23T07:11:31"
+"updated": "2026-12-24T07:29:35"
 }

@@ -1,5 +1,5 @@
 {
-"count": 1395,
+"count": 1394,
 "items": {
 "9MSNJ9K0K211": {
 "currency": "EUR",
@@ -3689,7 +3689,7 @@
 "9NTG1CG74F2L": {
 "currency": "EUR",
 "free_since": "",
-"title": "HITMAN WOA Free Demo ft. Bawma"
+"title": "HITMAN WOA Free Demo"
 },
 "9NTH8ZLDHJ4M": {
 "currency": "EUR",
@@ -4385,11 +4385,6 @@
 "currency": "EUR",
 "free_since": "",
 "title": "INSTEAD-GAMES"
-},
-"9P1Q7540BNKT": {
-"currency": "EUR",
-"free_since": "2026-11-19",
-"title": "You're Nuts! Friend's Pass"
 },
 "9P1QG9Q5L222": {
 "currency": "EUR",
@@ -5209,7 +5204,7 @@
 "9P87KLGFFB0H": {
 "currency": "EUR",
 "free_since": "",
-"title": "Off The Grid (Game Preview)"
+"title": "Off The Grid"
 },
 "9P87V8FBZWNT": {
 "currency": "EUR",
@@ -6978,5 +6973,5 @@
 }
 },
 "market": "BG",
-"updated": "2026-12-23T07:19:57"
+"updated": "2026-12-24T07:36:48"
 }

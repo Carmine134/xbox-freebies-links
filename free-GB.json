@@ -1,5 +1,5 @@
 {
-"count": 2507,
+"count": 2505,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "GBP",
@@ -3236,11 +3236,6 @@
 "free_since": "",
 "title": "Accessory: Royal Monocle"
 },
-"9NG0B3DF6W26": {
-"currency": "GBP",
-"free_since": "2026-12-10",
-"title": "Character Customization Item: Wings of Freedom Hoodie"
-},
 "9NG1JPX403JM": {
 "currency": "GBP",
 "free_since": "",
@@ -4964,7 +4959,7 @@
 "9NTG1CG74F2L": {
 "currency": "GBP",
 "free_since": "",
-"title": "HITMAN WOA Free Demo ft. Bawma"
+"title": "HITMAN WOA Free Demo"
 },
 "9NTH8ZLDHJ4M": {
 "currency": "GBP",
@@ -5149,7 +5144,7 @@
 "9NVJWR50KRXX": {
 "currency": "GBP",
 "free_since": "",
-"title": "HITMAN WOA Free Demo ft. Bawma"
+"title": "HITMAN World of Assassination Part One"
 },
 "9NVKQ49LZ6DT": {
 "currency": "GBP",
@@ -5890,11 +5885,6 @@
 "currency": "GBP",
 "free_since": "",
 "title": "INSTEAD-GAMES"
-},
-"9P1Q7540BNKT": {
-"currency": "GBP",
-"free_since": "2026-11-19",
-"title": "You're Nuts! Friend's Pass"
 },
 "9P1QG9Q5L222": {
 "currency": "GBP",
@@ -7034,7 +7024,7 @@
 "9P87KLGFFB0H": {
 "currency": "GBP",
 "free_since": "",
-"title": "Off The Grid (Game Preview)"
+"title": "Off The Grid"
 },
 "9P87V8FBZWNT": {
 "currency": "GBP",
@@ -12538,5 +12528,5 @@
 }
 },
 "market": "GB",
-"updated": "2026-12-23T07:11:31"
+"updated": "2026-12-24T07:29:35"
 }
