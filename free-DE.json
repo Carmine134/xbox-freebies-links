@@ -1,5 +1,5 @@
 {
-"count": 2394,
+"count": 2393,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "EUR",
@@ -7971,11 +7971,6 @@
 "free_since": "",
 "title": "Accessory: Protective Band"
 },
-"9PJ2892FZB1T": {
-"currency": "EUR",
-"free_since": "",
-"title": "Lootbound Demo"
-},
 "9PJ2SZPXZK8Q": {
 "currency": "EUR",
 "free_since": "",
@@ -11973,5 +11968,5 @@
 }
 },
 "market": "DE",
-"updated": "2026-12-24T07:28:44"
+"updated": "2026-12-25T07:39:04"
 }

@@ -1,5 +1,5 @@
 {
-"count": 1397,
+"count": 1396,
 "items": {
 "9MSNJ9K0K211": {
 "currency": "RON",
@@ -6146,11 +6146,6 @@
 "free_since": "2026-11-18",
 "title": "Accessory: Protective Band"
 },
-"9PJ2892FZB1T": {
-"currency": "RON",
-"free_since": "",
-"title": "Lootbound Demo"
-},
 "9PJ2TV9X14QP": {
 "currency": "RON",
 "free_since": "",
@@ -6988,5 +6983,5 @@
 }
 },
 "market": "RO",
-"updated": "2026-12-24T07:36:01"
+"updated": "2026-12-25T07:47:36"
 }

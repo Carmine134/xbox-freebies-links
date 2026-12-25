@@ -1,5 +1,5 @@
 {
-"count": 1441,
+"count": 1440,
 "items": {
 "9MSNJ9K0K211": {
 "currency": "ISK",
@@ -6341,11 +6341,6 @@
 "free_since": "2026-11-18",
 "title": "Accessory: Protective Band"
 },
-"9PJ2892FZB1T": {
-"currency": "ISK",
-"free_since": "",
-"title": "Lootbound Demo"
-},
 "9PJ2TV9X14QP": {
 "currency": "ISK",
 "free_since": "",
@@ -7208,5 +7203,5 @@
 }
 },
 "market": "IS",
-"updated": "2026-12-24T07:31:11"
+"updated": "2026-12-25T07:41:52"
 }
