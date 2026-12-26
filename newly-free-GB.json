@@ -1,5 +1,5 @@
 {
-"count": 8,
+"count": 5,
 "days": 21,
 "items": {
 "9MVFGT03XK7F": {
@@ -22,27 +22,12 @@
 "free_since": "2026-12-12",
 "title": "Path of Exile 2"
 },
-"9NMBXNLT82LK": {
-"currency": "GBP",
-"free_since": "2026-12-04",
-"title": "Pendant: ICHIRAN FELYNE\u30fbBLACK"
-},
-"9PB27N1LQ43G": {
-"currency": "GBP",
-"free_since": "2026-12-04",
-"title": "Pendant: ICHIRAN FELYNE\u30fbRED"
-},
 "9PKZ19BRP8X2": {
 "currency": "GBP",
 "free_since": "2026-12-22",
 "title": "The Zibbo Show demo"
-},
-"9PMH53T71WBB": {
-"currency": "GBP",
-"free_since": "2026-12-04",
-"title": "Dead City: Red Protocol"
 }
 },
 "market": "GB",
-"updated": "2026-12-25T07:40:00"
+"updated": "2026-12-26T07:20:45"
 }

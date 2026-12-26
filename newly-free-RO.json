@@ -1,5 +1,5 @@
 {
-"count": 6,
+"count": 5,
 "days": 21,
 "items": {
 "9MVFGT03XK7F": {
@@ -26,13 +26,8 @@
 "currency": "RON",
 "free_since": "2026-12-22",
 "title": "The Zibbo Show demo"
-},
-"9PMH53T71WBB": {
-"currency": "RON",
-"free_since": "2026-12-04",
-"title": "Dead City: Red Protocol"
 }
 },
 "market": "RO",
-"updated": "2026-12-25T07:47:36"
+"updated": "2026-12-26T07:28:18"
 }
