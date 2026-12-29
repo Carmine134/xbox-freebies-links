@@ -2806,11 +2806,6 @@
 "free_since": "",
 "title": "Radiant: Guardians Of Light Demo"
 },
-"9ND1VZ2CK6N3": {
-"currency": "EUR",
-"free_since": "",
-"title": "Avatar Legends: The Fighting Game - Tagah Character Pack"
-},
 "9ND31K0WF16T": {
 "currency": "EUR",
 "free_since": "",
@@ -8426,6 +8421,11 @@
 "free_since": "",
 "title": "Starliner Evolved"
 },
+"9PMG2VRV4DT4": {
+"currency": "EUR",
+"free_since": "",
+"title": "You're Nuts! Friend's Pass"
+},
 "9PMH53T71WBB": {
 "currency": "EUR",
 "free_since": "2026-12-04",
@@ -11968,5 +11968,5 @@
 }
 },
 "market": "DE",
-"updated": "2026-12-28T08:08:33"
+"updated": "2026-12-29T08:13:24"
 }
