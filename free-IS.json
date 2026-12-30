@@ -1,5 +1,5 @@
 {
-"count": 1440,
+"count": 1439,
 "items": {
 "9MSNJ9K0K211": {
 "currency": "ISK",
@@ -3986,11 +3986,6 @@
 "free_since": "",
 "title": "SkyCityRebirth"
 },
-"9NWBBBJL4BGC": {
-"currency": "ISK",
-"free_since": "",
-"title": "K53 Simulator Pro"
-},
 "9NWCWLK6Z4M0": {
 "currency": "ISK",
 "free_since": "",
@@ -7203,5 +7198,5 @@
 }
 },
 "market": "IS",
-"updated": "2026-12-29T08:16:08"
+"updated": "2026-12-30T08:03:21"
 }

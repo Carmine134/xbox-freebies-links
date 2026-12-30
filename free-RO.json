@@ -1,5 +1,5 @@
 {
-"count": 1396,
+"count": 1395,
 "items": {
 "9MSNJ9K0K211": {
 "currency": "RON",
@@ -3881,11 +3881,6 @@
 "free_since": "",
 "title": "SkyCityRebirth"
 },
-"9NWBBBJL4BGC": {
-"currency": "RON",
-"free_since": "",
-"title": "K53 Simulator Pro"
-},
 "9NWCWLK6Z4M0": {
 "currency": "RON",
 "free_since": "",
@@ -6983,5 +6978,5 @@
 }
 },
 "market": "RO",
-"updated": "2026-12-29T08:21:28"
+"updated": "2026-12-30T08:08:52"
 }
