@@ -1,5 +1,5 @@
 {
-"count": 2500,
+"count": 2501,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "NOK",
@@ -3845,6 +3845,11 @@
 "currency": "NOK",
 "free_since": "",
 "title": "War Robots: Frontiers"
+},
+"9NL1HL126RPQ": {
+"currency": "NOK",
+"free_since": "",
+"title": "HONKSHOT"
 },
 "9NL2FT71MNSK": {
 "currency": "NOK",
@@ -12503,5 +12508,5 @@
 }
 },
 "market": "NO",
-"updated": "2026-12-31T07:56:43"
+"updated": "2027-01-01T08:07:42"
 }

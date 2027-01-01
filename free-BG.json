@@ -1,5 +1,5 @@
 {
-"count": 1410,
+"count": 1411,
 "items": {
 "9MSNJ9K0K211": {
 "currency": "EUR",
@@ -2930,6 +2930,11 @@
 "currency": "EUR",
 "free_since": "",
 "title": "War Robots: Frontiers"
+},
+"9NL1HL126RPQ": {
+"currency": "EUR",
+"free_since": "",
+"title": "HONKSHOT"
 },
 "9NL2FT71MNSK": {
 "currency": "EUR",
@@ -7053,5 +7058,5 @@
 }
 },
 "market": "BG",
-"updated": "2026-12-31T08:01:36"
+"updated": "2027-01-01T08:12:58"
 }

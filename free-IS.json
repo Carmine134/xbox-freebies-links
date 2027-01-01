@@ -1,5 +1,5 @@
 {
-"count": 1457,
+"count": 1458,
 "items": {
 "9MSNJ9K0K211": {
 "currency": "ISK",
@@ -2990,6 +2990,11 @@
 "currency": "ISK",
 "free_since": "",
 "title": "War Robots: Frontiers"
+},
+"9NL1HL126RPQ": {
+"currency": "ISK",
+"free_since": "",
+"title": "HONKSHOT"
 },
 "9NL2FT71MNSK": {
 "currency": "ISK",
@@ -7288,5 +7293,5 @@
 }
 },
 "market": "IS",
-"updated": "2026-12-31T07:57:16"
+"updated": "2027-01-01T08:08:18"
 }

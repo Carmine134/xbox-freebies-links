@@ -1,5 +1,5 @@
 {
-"count": 2401,
+"count": 2402,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "HUF",
@@ -3750,6 +3750,11 @@
 "currency": "HUF",
 "free_since": "",
 "title": "War Robots: Frontiers"
+},
+"9NL1HL126RPQ": {
+"currency": "HUF",
+"free_since": "",
+"title": "HONKSHOT"
 },
 "9NL2FT71MNSK": {
 "currency": "HUF",
@@ -12008,5 +12013,5 @@
 }
 },
 "market": "HU",
-"updated": "2026-12-31T07:57:51"
+"updated": "2027-01-01T08:08:59"
 }
