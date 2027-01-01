@@ -65319,6 +65319,16 @@
     "price": null,
     "title": "World of Warships: Legends \u2013 Fateful Wind"
    },
+   "9NL1HL126RPQ": {
+    "achievements": false,
+    "checked": "2027-01-01",
+    "currency": "USD",
+    "free": true,
+    "kind": "Game",
+    "price": 0.0,
+    "title": "HONKSHOT",
+    "trial": false
+   },
    "9NL1XSMV9B6Q": {
     "checked": "2027-01-01",
     "currency": "",
@@ -77428,7 +77438,7 @@
    },
    "9PMKVFQWZR2Q": {
     "achievements": false,
-    "checked": "2026-12-22",
+    "checked": "2027-01-01",
     "currency": "USD",
     "free": true,
     "kind": "Game",
@@ -87375,5 +87385,5 @@
    }
   }
  },
- "updated": "2027-01-01T09:01:01"
+ "updated": "2027-01-01T12:04:22"
 }
