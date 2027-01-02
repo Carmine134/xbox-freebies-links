@@ -1,5 +1,5 @@
 {
-"count": 2448,
+"count": 2449,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "DKK",
@@ -3415,6 +3415,11 @@
 "currency": "DKK",
 "free_since": "",
 "title": "Roller Champions\u2122"
+},
+"9NHN628C6BCV": {
+"currency": "DKK",
+"free_since": "",
+"title": "Jimmy's Adventure"
 },
 "9NHP2RNRS2DC": {
 "currency": "DKK",
@@ -12243,5 +12248,5 @@
 }
 },
 "market": "DK",
-"updated": "2027-01-01T08:11:45"
+"updated": "2027-01-02T07:48:07"
 }

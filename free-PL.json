@@ -1,5 +1,5 @@
 {
-"count": 2416,
+"count": 2417,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "PLN",
@@ -3405,6 +3405,11 @@
 "currency": "PLN",
 "free_since": "",
 "title": "Roller Champions\u2122"
+},
+"9NHN628C6BCV": {
+"currency": "PLN",
+"free_since": "",
+"title": "Jimmy's Adventure"
 },
 "9NHP2RNRS2DC": {
 "currency": "PLN",
@@ -12083,5 +12088,5 @@
 }
 },
 "market": "PL",
-"updated": "2027-01-01T08:09:39"
+"updated": "2027-01-02T07:45:56"
 }

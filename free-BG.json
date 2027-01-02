@@ -1,5 +1,5 @@
 {
-"count": 1411,
+"count": 1412,
 "items": {
 "9MSNJ9K0K211": {
 "currency": "EUR",
@@ -2640,6 +2640,11 @@
 "currency": "EUR",
 "free_since": "",
 "title": "War Robots: Frontiers - Pilot's Heart"
+},
+"9NHN628C6BCV": {
+"currency": "EUR",
+"free_since": "",
+"title": "Jimmy's Adventure"
 },
 "9NHP2RNRS2DC": {
 "currency": "EUR",
@@ -7058,5 +7063,5 @@
 }
 },
 "market": "BG",
-"updated": "2027-01-01T08:12:58"
+"updated": "2027-01-02T07:49:26"
 }

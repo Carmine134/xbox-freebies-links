@@ -1,5 +1,5 @@
 {
-"count": 2402,
+"count": 2403,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "HUF",
@@ -3395,6 +3395,11 @@
 "currency": "HUF",
 "free_since": "",
 "title": "Roller Champions\u2122"
+},
+"9NHN628C6BCV": {
+"currency": "HUF",
+"free_since": "",
+"title": "Jimmy's Adventure"
 },
 "9NHP2RNRS2DC": {
 "currency": "HUF",
@@ -12013,5 +12018,5 @@
 }
 },
 "market": "HU",
-"updated": "2027-01-01T08:08:59"
+"updated": "2027-01-02T07:45:12"
 }

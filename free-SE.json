@@ -1,5 +1,5 @@
 {
-"count": 2447,
+"count": 2448,
 "items": {
 "9MSMWZ25NVRN": {
 "currency": "SEK",
@@ -3415,6 +3415,11 @@
 "currency": "SEK",
 "free_since": "",
 "title": "Roller Champions\u2122"
+},
+"9NHN628C6BCV": {
+"currency": "SEK",
+"free_since": "",
+"title": "Jimmy's Adventure"
 },
 "9NHP2RNRS2DC": {
 "currency": "SEK",
@@ -12238,5 +12243,5 @@
 }
 },
 "market": "SE",
-"updated": "2027-01-01T08:11:04"
+"updated": "2027-01-02T07:47:23"
 }
